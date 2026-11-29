@@ -1,7 +1,7 @@
-{{- /* News post. Context: dict "page" (page) and "style" ("home" = su-posts look of the home page, "list" or "single" = blog entry). */ -}}
+{{- /* News post. Context: dict "page" (page) and "style" ("home" = home page, "list" = blog list, both as cards; "single" = blog entry). */ -}}
 {{- $p := .page -}}
 {{- $style := .style | default "list" -}}
-<article class="omv-post omv-post-{{ $style }}">
+<article class="omv-post omv-post-{{ $style }}{{ if ne $style "single" }} omv-post-card{{ end }}">
   {{ if eq $style "single" }}
     <h1 class="omv-post-title">{{ $p.Title | emojify }}</h1>
   {{ else }}
@@ -12,12 +12,10 @@
     {{ range $p.GetTerms "categories" }}<a class="omv-chip" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
   </div>
   <div class="omv-post-content">{{ $p.Content }}</div>
-  {{ if ne $style "home" }}
+  {{ if eq $style "single" }}
     <footer class="omv-post-footer">
-      {{ if eq $style "single" }}
-        {{ with $p.PrevInSection }}<div>{{ partial "icon.html" "mdi-chevron-left" }}<a href="{{ .RelPermalink }}" rel="prev">{{ .Title }}</a></div>{{ end }}
-        {{ with $p.NextInSection }}<div>{{ partial "icon.html" "mdi-chevron-right" }}<a href="{{ .RelPermalink }}" rel="next">{{ .Title }}</a></div>{{ end }}
-      {{ end }}
+      {{ with $p.PrevInSection }}<div>{{ partial "icon.html" "mdi-chevron-left" }}<a href="{{ .RelPermalink }}" rel="prev">{{ .Title }}</a></div>{{ end }}
+      {{ with $p.NextInSection }}<div>{{ partial "icon.html" "mdi-chevron-right" }}<a href="{{ .RelPermalink }}" rel="next">{{ .Title }}</a></div>{{ end }}
     </footer>
   {{ end }}
 </article>
