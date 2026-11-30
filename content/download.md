@@ -36,7 +36,7 @@ Fingerprint: D675 06C8 78E0 8A94 FD7E  0094 2486 3F0C 716B 980B
 
 # Packages
 
-The package repository can be accessed via <https://packages.openmediavault.org/public>. The repository is signed with:
+The package repository can be accessed via <https://packages.openmediavault.org/>. The repository is signed with:
 
 ```
 PGP key ID: 2EF35D13
