@@ -14,8 +14,8 @@
   <div class="omv-post-content">{{ $p.Content }}</div>
   {{ if eq $style "single" }}
     <footer class="omv-post-footer">
-      {{ with $p.PrevInSection }}<div>{{ partial "icon.html" "mdi-chevron-left" }}<a href="{{ .RelPermalink }}" rel="prev">{{ .Title }} ({{ .Date.Format "2006-01-02" }})</a></div>{{ end }}
-      {{ with $p.NextInSection }}<div>{{ partial "icon.html" "mdi-chevron-right" }}<a href="{{ .RelPermalink }}" rel="next">{{ .Title }} ({{ .Date.Format "2006-01-02" }})</a></div>{{ end }}
+      {{ with $p.PrevInSection }}<div>{{ partial "icon.html" "mdi-chevron-left" }}<a href="{{ .RelPermalink }}" rel="prev">{{ .Title }} [{{ .Date.Format "2006-01-02" }}]</a></div>{{ end }}
+      {{ with $p.NextInSection }}<div>{{ partial "icon.html" "mdi-chevron-right" }}<a href="{{ .RelPermalink }}" rel="next">{{ .Title }} [{{ .Date.Format "2006-01-02" }}]</a></div>{{ end }}
     </footer>
   {{ end }}
 </article>
