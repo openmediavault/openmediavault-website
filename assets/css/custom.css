@@ -213,21 +213,21 @@
 
 html.dark {
   --omv-text: #d9e3f3; /* M3 on-surface (dark neutral 90) */
-  --omv-text-muted: #b7c8de; /* M3 on-surface-variant (dark neutral-variant 80) */
+  --omv-text-muted: #d3e4fb; /* on-surface-variant as used by the OMV Workbench */
   --omv-link: #85c3ec;
   --omv-link-hover: #b9dff8;
   --omv-border: #38485a; /* M3 outline-variant (dark neutral-variant 30) */
-  --omv-meta: #b7c8de;
+  --omv-meta: #d3e4fb;
   --omv-bg: rgb(var(--color-neutral-800));
   --omv-card-bg: #121c28; /* M3 surface-container-low (dark neutral 10) */
   --omv-card-icon-bg: #212b37; /* M3 surface-container-high (dark neutral 17) */
   --omv-header-bg: #0a141f; /* M3 surface (dark neutral 6) */
-  --omv-header-fg: #b7c8de;
+  --omv-header-fg: #d3e4fb;
   --omv-header-hover: rgba(217, 227, 243, 0.08);
   --omv-header-current: #374954;
   --omv-header-current-fg: #d2e5f3;
   --omv-header-menu-bg: #16202c; /* M3 surface-container (dark neutral 12) */
-  --omv-logo: #b7c8de; /* M3 on-surface-variant (dark neutral-variant 80) */
+  --omv-logo: #d3e4fb; /* on-surface-variant as used by the OMV Workbench */
   --omv-hero-bg: #0f3a56;
   --omv-hero-fg: #fff;
   --omv-hero-fg-soft: rgba(255, 255, 255, 0.86);
