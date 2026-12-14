@@ -518,22 +518,23 @@ body .article-content > :last-child { margin-bottom: 0; }
 #single_header { margin: 0 0 34px; }
 #single_header h1 { margin: 0; }
 #single_header > div { display: none; }
-.prose h2, .omv-home h2 { font-size: 28px; font-weight: 300; line-height: 36px; margin: 0 0 20px; letter-spacing: normal; color: var(--omv-text); }
-.prose h3 { font-size: 22px; font-weight: 400; line-height: 28px; margin: 0 0 20px; color: var(--omv-text); }
-.prose h4 { font-size: 16px; font-weight: 500; line-height: 24px; margin: 0 0 20px; color: var(--omv-text); }
+.prose h2, .omv-section-header h2 { font-size: 28px; font-weight: 300; line-height: 36px; margin: 0 0 20px; letter-spacing: normal; color: var(--omv-text); }
+/* Post content headings sit one step below the post title: ## = M3 title-large, ### = title-medium */
+.prose h3, .omv-post-content :is(h1, h2) { font-size: 22px; font-weight: 400; line-height: 28px; margin: 0 0 20px; color: var(--omv-text); }
+.prose h4, .omv-post-content :is(h3, h4) { font-size: 16px; font-weight: 500; line-height: 24px; margin: 0 0 20px; color: var(--omv-text); }
 .prose strong, .omv-post-content strong { font-weight: 700; color: inherit; }
 /* Paragraphs that consist only of bold text act as small titles (e.g. package names in news posts): M3 title-medium */
 .omv-post-content p > strong:only-child { font-weight: 600; }
 .prose a, .omv-post-content a { font-weight: inherit; text-decoration: none; }
 .prose img, .omv-post-content img { border-radius: var(--omv-radius); }
-/* Section headings inside page content (`# ...` in Markdown) are section-sized like "Features" on the home page, below the 40px page title */
-.article-content h1, .article-content h2 { font-size: 28px; margin: 40px 0 20px; }
-.article-content h3 { margin: 32px 0 16px; }
-.article-content > :is(h1, h2, h3):first-child, .article-content > .omv-ad + :is(h1, h2, h3) { margin-top: 0; }
+/* Section headings in page content (`#`/`##` in Markdown) are section-sized like "Features" on the home page; weight 400 = M3 headline */
+.article-content :is(h1, h2) { font-size: 28px; line-height: 36px; margin: 40px 0 20px; font-weight: 400; }
+.article-content :is(h3, h4), .omv-post-content :is(h1, h2, h3, h4) { margin: 32px 0 16px; }
+:is(.article-content, .omv-post-content) > :is(h1, h2, h3, h4):first-child, .article-content > .omv-ad + :is(h1, h2, h3) { margin-top: 0; }
 @media (max-width: 768px) {
   .prose h1, .omv-home h1, #single_header h1 { font-size: 32px; line-height: 40px; }
-  .prose h2, .omv-home h2 { font-size: 24px; line-height: 32px; }
-  .article-content h1, .article-content h2 { font-size: 24px; line-height: 32px; }
+  .prose h2, .omv-section-header h2 { font-size: 24px; line-height: 32px; }
+  .article-content :is(h1, h2) { font-size: 24px; line-height: 32px; }
 }
 
 /* Home page sections */
