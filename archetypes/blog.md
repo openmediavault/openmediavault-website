@@ -1,4 +1,4 @@
-{{- $name := .File.ContentBaseName | replaceRE `^\d{4}-\d{2}-\d{2}-` "" -}}
+{{- $name := .File.ContentBaseName | replaceRE `^\d{4}-\d{2}-\d{2}(-\d{4})?-` "" -}}
 {{- $hash := printf "%s-%d" $name now.UnixNano | crypto.SHA1 -}}
 ---
 title: "{{ $name | replaceRE "-" " " | humanize }}"

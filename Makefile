@@ -24,7 +24,7 @@ help:
 	@echo "make update      update the Blowfish theme to its latest release (shallow); review and commit"
 	@echo "make build       build the site into public/ (Hugo $(HUGO_VERSION) in a container)"
 	@echo "make serve       start the dev server on http://localhost:$(PORT)"
-	@echo "make new POST=blog/2026-11-11-title.md   create a news post"
+	@echo "make new POST=blog/2026-11-11-1530-title.md   create a news post (HHMM keeps same-day posts sorted)"
 	@echo "make clean       remove public/ and resources/_gen/"
 	@echo "make sync        clean build, then run ./sync.sh (local only, not in Git)"
 	@echo ""

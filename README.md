@@ -18,7 +18,7 @@ Docker (or Podman) is the only requirement: Hugo runs in the official container 
 ## Writing a news post
 
 ```bash
-make new POST=blog/$(date +%Y-%m-%d)-new-updates-available.md
+make new POST=blog/$(date +%Y-%m-%d-%H%M)-new-updates-available.md
 ```
 
 The archetype (`archetypes/blog.md`) fills in the front matter from the file name, with the date prefix removed and a unique ID appended to the slug:
