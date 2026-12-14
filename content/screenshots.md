@@ -9,6 +9,11 @@ showPagination: false
 ---
 
 <div class="omv-gallery">
+  <img src="/wp-content/uploads/2026/12/omv8_login_page.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_login_page.png" alt="" loading="lazy">
+  <img src="/wp-content/uploads/2026/12/omv8_dashboard_light.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_dashboard_light.png" alt="" loading="lazy">
+  <img src="/wp-content/uploads/2026/12/omv8_dashboard_dark.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_dashboard_dark.png" alt="" loading="lazy">
+  <img src="/wp-content/uploads/2026/12/omv8_filesystems_page.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_filesystems_page.png" alt="" loading="lazy">
+  <img src="/wp-content/uploads/2026/12/omv8_plugins_page.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_plugins_page.png" alt="" loading="lazy">
   <img src="/wp-content/uploads/2021/11/omv6_login-1024x703.png" data-zoom-src="/wp-content/uploads/2021/11/omv6_login.png" alt="" loading="lazy">
   <img src="/wp-content/uploads/2021/11/omv6_dashboard-1024x704.png" data-zoom-src="/wp-content/uploads/2021/11/omv6_dashboard.png" alt="" loading="lazy">
   <img src="/wp-content/uploads/2022/03/container_based_plugins-1024x790.png" data-zoom-src="/wp-content/uploads/2022/03/container_based_plugins.png" alt="" loading="lazy">
