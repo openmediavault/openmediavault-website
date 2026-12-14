@@ -5,15 +5,15 @@ slug: "new-updates-available-174"
 categories: ["News"]
 ---
 
-**openmediavault 7.7.10**
+### openmediavault 7.7.10
 
 - Add `ID` column, hidden by default, to the `User/Group Permissions` table on the `Storage | Shared Folders | ACL` page. Additionally display the UID and GID in the `Owner` and `Group` dropdown boxes.
 
-**openmediavault-filebrowser 7.0.2**
+### openmediavault-filebrowser 7.0.2
 
 - Set filebrowser image tag to `v2.32.0`.
 
-**openmediavault-k8s 7.4.10**
+### openmediavault-k8s 7.4.10
 
 - Allow the deletion of PVs and PVCs in `Failed` phase.
 - Fix the file mode bits of the systemd unit file k3s.service to prevent `is marked world-writable` warnings.

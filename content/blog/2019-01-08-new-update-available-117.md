@@ -5,7 +5,7 @@ slug: "new-update-available-117"
 categories: ["News"]
 ---
 
-**openmediavault 4.1.17**
+### openmediavault 4.1.17
 
 - Update locales.
 - Issue #256: Get S.M.A.R.T. drive temperature from Samsung NVMe devices.

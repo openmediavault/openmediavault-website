@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 1.0.26**
+### openmediavault 1.0.26
 
 - Mantis 0001132: Filesystem not written to fstab when there is no ‘hidden’ attribute.

@@ -5,7 +5,7 @@ slug: "new-update-available-139"
 categories: ["News"]
 ---
 
-**openmediavault 5.4.6**
+### openmediavault 5.4.6
 
 - Various improvements.
 - Issue #703: Using OMV_WEBGUI_TITLE breaks Salt rendering.

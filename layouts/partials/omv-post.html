@@ -1,4 +1,4 @@
-{{- /* News post. Context: dict "page" (page) and "style" ("home" = home page, "list" = blog list, both as cards; "single" = blog entry). */ -}}
+{{- /* News post. Context: dict "page" (page) and "style" ("home" = home page, "list" = blog list, both as cards with the summary; "single" = blog entry). */ -}}
 {{- $p := .page -}}
 {{- $style := .style | default "list" -}}
 <article class="omv-post omv-post-{{ $style }}{{ if ne $style "single" }} omv-post-card{{ end }}">
@@ -11,11 +11,13 @@
     <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date | time.Format "2. January 2006" }}</time>
     {{ range $p.GetTerms "categories" }}<a class="omv-chip" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
   </div>
-  <div class="omv-post-content">{{ $p.Content }}</div>
+  <div class="omv-post-content">{{ cond (eq $style "single") $p.Content $p.Summary }}</div>
   {{ if eq $style "single" }}
     <footer class="omv-post-footer">
       {{ with $p.PrevInSection }}<div>{{ partial "icon.html" "mdi-chevron-left" }}<a href="{{ .RelPermalink }}" rel="prev">{{ .Title }} [{{ .Date.Format "2006-01-02" }}]</a></div>{{ end }}
       {{ with $p.NextInSection }}<div>{{ partial "icon.html" "mdi-chevron-right" }}<a href="{{ .RelPermalink }}" rel="next">{{ .Title }} [{{ .Date.Format "2006-01-02" }}]</a></div>{{ end }}
     </footer>
+  {{ else if $p.Truncated }}
+    <p class="omv-post-more" aria-hidden="true"><span class="button text">Read more</span></p>
   {{ end }}
 </article>

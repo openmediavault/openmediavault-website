@@ -7,13 +7,13 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.4.19**
+### openmediavault 0.4.19
 
 - Update locales.
 - Restrict various comment fields in WebGUI.
 - Fix bug in Samba recycle dir config script. Set missing executable bit.
 
-**openmediavault-netatalk 0.4.2**
+### openmediavault-netatalk 0.4.2
 
 - Mantis 0000712: Guest login using AFP plugin not working.
 

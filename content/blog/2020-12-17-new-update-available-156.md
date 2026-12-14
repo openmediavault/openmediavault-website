@@ -5,6 +5,6 @@ slug: "new-update-available-156"
 categories: ["News"]
 ---
 
-**openmediavault 5.5.19**
+### openmediavault 5.5.19
 
 - Issue #884: Do not bind session to IP address anymore.

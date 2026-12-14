@@ -5,7 +5,7 @@ slug: "new-update-available-150"
 categories: ["News"]
 ---
 
-**openmediavault 5.5.11**
+### openmediavault 5.5.11
 
 - Update locales.
 - Do not allow to create NFS shares using shared folders with blanks in their relative path. SaltStack can’t handle such bind mounts (https://github.com/saltstack/salt/issues/54508).

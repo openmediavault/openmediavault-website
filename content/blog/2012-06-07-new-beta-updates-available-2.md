@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.0.12**
+### openmediavault 0.3.0.12
 
 - Flush mailq once a day if email notification service is disabled.
 - Fix bug in Apt::getUpgraded RPC.
@@ -17,7 +17,7 @@ The following changes has been done:
 - Mantis 0000492: NTFS disk names jumping around.
 - Mantis 0000494: The folders created by the shared can’t be delete by the GUI.
 
-**openmediavault-clamav 0.3.0.2**
+### openmediavault-clamav 0.3.0.2
 
 - Update locales.
 - Display more informations about scheduled scan jobs in grid.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.5.31**
+### openmediavault 0.5.31
 
 - Update locales.
 - Fix bug in WebGUI class OMV.window.Upload.

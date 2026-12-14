@@ -7,11 +7,11 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.8**
+### openmediavault 0.3.8
 
 - Fix access bug when a SMB/CIFS share is declared as public. Thanks to premudriy for the research and fix.
 
-**openmediavault 0.4.9**
+### openmediavault 0.4.9
 
 - Update locales.
 - Fix access bug when a SMB/CIFS share is declared as public. Thanks to premudriy for the research and fix.

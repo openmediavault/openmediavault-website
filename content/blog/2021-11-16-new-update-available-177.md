@@ -5,7 +5,7 @@ slug: "new-update-available-177"
 categories: ["News"]
 ---
 
-**openmediavault 6.0.2**
+### openmediavault 6.0.2
 
 - Replace CLI tool omv-update by omv-upgrade.
 - Fixed a routing problem in the workbench that only affected plugins.

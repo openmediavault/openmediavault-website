@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.0.9**
+### openmediavault 0.3.0.9
 
 - Update locales.
 - Add help informations in WebGUI to various form fields.

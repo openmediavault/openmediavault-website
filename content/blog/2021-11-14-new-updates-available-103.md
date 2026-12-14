@@ -5,12 +5,12 @@ slug: "new-updates-available-103"
 categories: ["News"]
 ---
 
-**openmediavault 5.6.20**
+### openmediavault 5.6.20
 
 - Fix various issues in omv-release-upgrade.
 - PR #1135: Fix fsid issue in NFS configuration.
 
-**openmediavault 6.0.1**
+### openmediavault 6.0.1
 
 - Fix issue when editing a power management task.
 - Issue #1127: Support ed25519 SSH public keys in the usersettings dialog.

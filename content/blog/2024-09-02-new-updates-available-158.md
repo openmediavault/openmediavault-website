@@ -5,11 +5,11 @@ slug: "new-updates-available-158"
 categories: ["News"]
 ---
 
-**openmediavault 7.4.7**
+### openmediavault 7.4.7
 
 - Support host names according to RFC1123.
 
-**openmediavault 7.3.0**
+### openmediavault 7.3.0
 
 - Upgrade K3S to v1.30.4+k3s1.
 - Create a wildcard SSL certificate.

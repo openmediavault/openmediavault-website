@@ -7,15 +7,15 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 1.18**
+### openmediavault 1.18
 
 - Mantis 0001302: Increase “wipe” size to also remove other file systems from disks.
 
-**openmediavault-usbbackup 1.4**
+### openmediavault-usbbackup 1.4
 
 - Use the filesystem backend to get the implementation class.
 
-**openmediavault 2.0.4**
+### openmediavault 2.0.4
 
 - Update locales.
 - Adapt WebGUI to Sencha ExtJS 5.
@@ -27,6 +27,6 @@ The following changes were made:
 - Mantis 0001303: Display connection link speed.
 - Mantis 0001306: Fix french translation issue.
 
-**openmediavault-usbbackup 2.0**
+### openmediavault-usbbackup 2.0
 
 - Adapt WebGUI to Sencha ExtJS 5.

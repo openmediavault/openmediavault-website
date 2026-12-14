@@ -5,7 +5,7 @@ slug: "new-updates-available-131"
 categories: ["News"]
 ---
 
-**openmediavault 6.3.5**
+### openmediavault 6.3.5
 
 - Update locale files.
 - Do not configure monit alerts for `CPU usage` and `Memory usage` if they are disabled in the UI.
@@ -16,6 +16,6 @@ categories: ["News"]
 - Display Cron expressions in human-readable descriptions on forms and in datatable columns.
 - Issue #1516: Adapt the UI so that it works properly behind reverse proxies.
 
-**openmediavault-clamav 6.0.3**
+### openmediavault-clamav 6.0.3
 
 - Translate Cron expressions to human-readable descriptions.

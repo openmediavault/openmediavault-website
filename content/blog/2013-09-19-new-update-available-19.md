@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.5.10**
+### openmediavault 0.5.10
 
 - Update locales.
 - Mantis 0000818: Monit alert: filesystem doesn’t exist when checking a filesystem. Use only mount points and not device paths.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.49**
+### openmediavault 0.5.49
 
 - Various code improvements.
 - Mantis 0001044: SMART Scheduled tests listing fails to load after drive removal.

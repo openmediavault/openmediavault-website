@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault (1.0.29)**
+### openmediavault (1.0.29)
 
 - Update locales.
 - Fix bug when using PHP >= 5.4.13. Enable the ability to load external XML entities.
@@ -18,7 +18,7 @@ The following changes were made:
 - Mantis 0001149: SMART data unavailable for external USB disks.
 - Mantis 0001150: Add support for public key authentication on SSH.
 
-**openmediavault (1.0.28)**
+### openmediavault (1.0.28)
 
 - Update locales.
 - Refactor browser language auto-detection.
@@ -26,7 +26,7 @@ The following changes were made:
 - Mantis 0001141: smartd: Reference disks by ATA-/SCSI-Id.
 - Mantis 0001142: Shares with spaces in the path/directory don’t appear when using FTP/FTPS.
 
-**openmediavault-nut (1.0.3)**
+### openmediavault-nut (1.0.3)
 
 - Update locales.
 - Fix bug when sending notification emails. Currently emails are send from user ‘nut’ which can’t be resolved by postfix.

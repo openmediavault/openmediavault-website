@@ -7,14 +7,14 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.18**
+### openmediavault 0.5.18
 
 - Update locales.
 - Improve storage device handling in core framework.
 - Fire OMV_NOTIFY_EVENT notifications after module services has been started/stopped, e.g. ‘org.openmediavault.module.service.nfs.stop’ or ‘org.openmediavault.module.service.samba.start’.
 - Remember the workspace tree panel state.
 
-**openmediavault-lvm2 0.5.3**
+### openmediavault-lvm2 0.5.3
 
 - Update locales.
 - Adapt plugin to framework changes.

@@ -5,7 +5,7 @@ slug: "new-update-available-250"
 categories: ["News"]
 ---
 
-**openmediavault 7.4.4**
+### openmediavault 7.4.4
 
 - Update locale files.
 - Get correct client IP in login message when system is behind a reverse proxy.

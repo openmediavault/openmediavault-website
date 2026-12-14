@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.1.15**
+### openmediavault 2.1.15
 
 - Mantis 0001395: FTP “Permit root login” does not work as expected.

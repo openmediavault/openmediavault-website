@@ -5,6 +5,6 @@ slug: "new-update-available-239"
 categories: ["News"]
 ---
 
-**openmediavault 6.9.11**
+### openmediavault 6.9.11
 
 - Fix issue in NFS configuration.

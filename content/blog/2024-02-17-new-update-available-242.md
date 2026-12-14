@@ -5,6 +5,6 @@ slug: "new-update-available-242"
 categories: ["News"]
 ---
 
-**openmediavault 6.9.14**
+### openmediavault 6.9.14
 
 - Issue #1703: Try to list devices in `SMART | Devices` page, even if smartctl fails.

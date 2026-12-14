@@ -5,7 +5,7 @@ slug: "new-update-available-169"
 categories: ["News"]
 ---
 
-**openmediavault 5.6.11**
+### openmediavault 5.6.11
 
 - Update locales.
 - Rsync reports submitted via email are filtered now, only the changed files will be listed.

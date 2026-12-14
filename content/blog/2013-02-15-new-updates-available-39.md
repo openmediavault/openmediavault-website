@@ -7,14 +7,14 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.4.20**
+### openmediavault 0.4.20
 
 - Update locales.
 - Add OMVFilesystem::getParentDeviceFile() method.
 - Add omv_set_default script helper function.
 - Mantis 0000724: Bug with group names with spaces for samba in shared folders.
 
-**openmediavault-usbbackup 0.4**
+### openmediavault-usbbackup 0.4
 
 - Initial release.
 

@@ -5,6 +5,6 @@ slug: "new-update-available-164"
 categories: ["News"]
 ---
 
-**openmediavault 5.6.4**
+### openmediavault 5.6.4
 
 - Issue #1001: Private keys of SSL certificates are not deleted.

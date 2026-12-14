@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.59**
+### openmediavault 0.5.59
 
 - Fix bug in omv-update command.

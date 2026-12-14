@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault-keyring 0.4**
+### openmediavault-keyring 0.4
 
 - Put openmediavault-keyring.gpg into trusted.gpg.d.
 - Remove key from trusted.gpg file.

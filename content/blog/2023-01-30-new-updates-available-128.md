@@ -5,11 +5,11 @@ slug: "new-updates-available-128"
 categories: ["News"]
 ---
 
-**openmediavault 6.2.0**
+### openmediavault 6.2.0
 
 - Relocate FTP service into a separate plugin. Please install the plugin if you are using the service. The configuration will be migrated.
 
-**openmediavault-ftp 6.0**
+### openmediavault-ftp 6.0
 
 - Initial release.
 

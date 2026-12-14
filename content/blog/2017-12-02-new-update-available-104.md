@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 3.0.94**
+### openmediavault 3.0.94
 
 - Various improvements.
 - Support predictable network device names in omv-initsystem.

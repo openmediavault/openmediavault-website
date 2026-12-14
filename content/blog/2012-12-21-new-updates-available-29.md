@@ -7,13 +7,13 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.4.7**
+### openmediavault 0.4.7
 
 - Update locales.
 - Add chinese translations. Thanks to Kochin Chang.
 - Various code improvements.
 
-**openmediavault-nut 0.4.1**
+### openmediavault-nut 0.4.1
 
 - Update locales.
 - Add chinese translations. Thanks to Kochin Chang.

@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.41**
+### openmediavault 0.5.41
 
 - Update locales.
 - Mantis 0001006: Software update notification is disabled but still sent.
 
-**openmediavault-netatalk 0.5.6**
+### openmediavault-netatalk 0.5.6
 
 - Update locales.
 - Mantis 0001008: Apple Filing Service Discovery need to be restarted in order to propagate new Time Machine Shares.

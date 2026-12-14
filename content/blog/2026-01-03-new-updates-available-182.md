@@ -5,13 +5,13 @@ slug: "new-updates-available-182"
 categories: ["News"]
 ---
 
-**openmediavault 8.0.5**
+### openmediavault 8.0.5
 
 - Add the environment variables OMV_SMARTMONTOOLS_UPDATE_DRIVEDB_ENABLED and OMV_SMARTMONTOOLS_UPDATE_DRIVEDB_OPTIONS to customize the weekly update of the smartmontools drive database.
 - Fix the sendmail wrapper bug when email notifications are disabled and the postfix configuration is generated.
 - Improved visualization of shared folders that point to a non-existent filesystem. These are now displayed as `Unavailable`.
 
-**openmediavault-md 8.0.1**
+### openmediavault-md 8.0.1
 
 - Adapt to Debian 13 defaults.
 

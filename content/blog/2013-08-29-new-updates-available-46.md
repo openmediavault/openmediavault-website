@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.6**
+### openmediavault 0.5.6
 
 - Various improvements and bugfixes.
 - Mantis 0000810: Web interface does not load at all, blank screen.
 
-**openmediavault-iscsitarget 0.5.2**
+### openmediavault-iscsitarget 0.5.2
 
 - Update locales.
 - Various improvements and bugfixes.

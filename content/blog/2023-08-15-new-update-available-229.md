@@ -5,7 +5,7 @@ slug: "new-update-available-229"
 categories: ["News"]
 ---
 
-**openmediavault 6.6.0**
+### openmediavault 6.6.0
 
 - Various improvements.
 - Do not forward error to UI from SMART device enumeration.

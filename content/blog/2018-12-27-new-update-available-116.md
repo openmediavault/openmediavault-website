@@ -5,7 +5,7 @@ slug: "new-update-available-116"
 categories: ["News"]
 ---
 
-**openmediavault-usbbackup 4.0.8**
+### openmediavault-usbbackup 4.0.8
 
 - Remove useless systemd unit file.
 - Fix bug in UI. The whole UI was not usable after closing the job dialog.

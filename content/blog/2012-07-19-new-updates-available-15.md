@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.0.18**
+### openmediavault 0.3.0.18
 
 - Update locales.
 - Display error image if requested RRD graph image is not available.
@@ -16,7 +16,7 @@ The following changes has been done:
 - Fix bug in Windows IE10.
 - Mantis 0000542: Fix bug in avahi-daemon config script.
 
-**openmediavault-netatalk 0.3.0.5**
+### openmediavault-netatalk 0.3.0.5
 
 - Update locales.
 - Add ‘Allow plain passwords’ option.

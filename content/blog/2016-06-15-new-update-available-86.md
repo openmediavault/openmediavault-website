@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.2.5**
+### openmediavault 2.2.5
 
 - Improve USB and rotational storage device detection.
 - Fix the dirty modules file problem.

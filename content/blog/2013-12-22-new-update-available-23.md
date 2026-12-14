@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.5.27**
+### openmediavault 0.5.27
 
 - Update locales.
 - Various code improvements in WebGUI.

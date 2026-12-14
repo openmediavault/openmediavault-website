@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.0.11**
+### openmediavault 0.3.0.11
 
 - Update locales.
 - Allow numbers as first character in a domain name.
@@ -23,7 +23,7 @@ The following changes has been done:
 
 - Update locales.
 
-**openmediavault-clamav 0.3**
+### openmediavault-clamav 0.3
 
 - Initial release
 

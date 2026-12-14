@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.48**
+### openmediavault 0.5.48
 
 - Update locales.
 - Fix file permission of database backups.

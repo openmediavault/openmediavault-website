@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.0.11**
+### openmediavault 2.0.11
 
 - Update locales.
 - Use ‘deadline’ I/O scheduler for non-rotating devices.

@@ -5,7 +5,7 @@ slug: "new-update-available-136"
 categories: ["News"]
 ---
 
-**openmediavault 5.4.1**
+### openmediavault 5.4.1
 
 - Update locales.
 - Raise an error when SMB/CIFS is activated and the DNS hostname is longer than 15 characters.

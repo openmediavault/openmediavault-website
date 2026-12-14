@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.2.2**
+### openmediavault 2.2.2
 
 - Various improvements.
 - Fix bug in the FileSystemMgmt::delete RPC.

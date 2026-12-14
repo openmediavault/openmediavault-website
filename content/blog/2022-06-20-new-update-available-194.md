@@ -5,7 +5,7 @@ slug: "new-update-available-194"
 categories: ["News"]
 ---
 
-**openmediavault 6.0.30**
+### openmediavault 6.0.30
 
 - Various bug fixes in UI.
 - Fix bug in RaidMgmt::remove() RPC.

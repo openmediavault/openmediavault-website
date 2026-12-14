@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.2.7**
+### openmediavault 2.2.7
 
 - Fix font issue in Chrome browser.
 - Get rid of the ‘Invalid JSON’ error.

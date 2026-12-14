@@ -5,7 +5,7 @@ slug: "new-updates-available-99"
 categories: ["News"]
 ---
 
-**openmediavault 5.6.0**
+### openmediavault 5.6.0
 
 - Update locales.
 - Improve UI to import a users public SSH key. Now SSH public keys in RFC 4716 and OpenSSH format can be imported.
@@ -19,20 +19,20 @@ categories: ["News"]
 - Issue #959: Improve SMART support for HPSA HBA.
 - Issue #968: Configured quota is not displayed correct.
 
-**openmediavault-diskstats 5.1.0**
+### openmediavault-diskstats 5.1.0
 
 - Adapt to modified OMV Python API.
 
-**openmediavault-forkeddaapd 5.0.3**
+### openmediavault-forkeddaapd 5.0.3
 
 - Update locales.
 - Fix bug in configuration file.
 - Issue #952: Disable MPD support by default. Can be enabled by settings the environment variable OMV_FORKEDDAAPD_MPD_PORT to 6600 or any other value.
 
-**openmediavault-nut 5.2.0**
+### openmediavault-nut 5.2.0
 
 - Adapt to modified OMV Python API.
 
-**openmediavault-usbbackup 5.0.7**
+### openmediavault-usbbackup 5.0.7
 
 - Issue #720: Execute backup job only when filesystems are up.

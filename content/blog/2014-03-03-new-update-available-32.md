@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.38**
+### openmediavault 0.5.38
 
 - Update locales.
 - Improve error logging.

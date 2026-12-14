@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.2.14**
+### openmediavault 2.2.14
 
 - Backport Chrome browser workaround to fix WebUI render issues.

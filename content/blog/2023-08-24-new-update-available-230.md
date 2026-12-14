@@ -5,7 +5,7 @@ slug: "new-update-available-230"
 categories: ["News"]
 ---
 
-**openmediavault 6.7.0**
+### openmediavault 6.7.0
 
 - Various improvements.
 - Display correct size of Btrfs file systems.

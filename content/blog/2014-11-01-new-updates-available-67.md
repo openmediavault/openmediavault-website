@@ -23,11 +23,11 @@ The following changes were made:
 - Mantis 0001167: /etc/postfix/smtp_header_checks is not updated during hostname changing.
 - Mantis 0001169: Empty progress text output in Windows IE.
 
-**openmediavault-clamav 1.0.2**
+### openmediavault-clamav 1.0.2
 
 - Update locales.
 - Quote shared folder paths in cron script to fix bug when the path contains white spaces.
 
-**openmediavault-owncloud 1.1.4**
+### openmediavault-owncloud 1.1.4
 
 - Mantis 0001172: Add package ‘locales’ as dependency.

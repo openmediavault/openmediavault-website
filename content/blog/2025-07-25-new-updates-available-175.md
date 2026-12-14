@@ -5,12 +5,12 @@ slug: "new-updates-available-175"
 categories: ["News"]
 ---
 
-**openmediavault 7.7.13**
+### openmediavault 7.7.13
 
 - Ignore `~/.toprc` when fetching `top` stats.
 - Several UI improvements for plugins.
 
-**openmediavault-k8s 7.4.11**
+### openmediavault-k8s 7.4.11
 
 - Update locale files.
 - Add dashboard widgets.

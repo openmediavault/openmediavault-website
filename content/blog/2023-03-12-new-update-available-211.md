@@ -5,7 +5,7 @@ slug: "new-update-available-211"
 categories: ["News"]
 ---
 
-**openmediavault 6.3.4**
+### openmediavault 6.3.4
 
 - Update locale files.
 - Rename various navigation menu items in the UI.

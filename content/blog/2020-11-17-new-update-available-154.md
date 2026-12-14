@@ -5,7 +5,7 @@ slug: "new-update-available-154"
 categories: ["News"]
 ---
 
-**openmediavault 5.5.17**
+### openmediavault 5.5.17
 
 ## WARNING … This update might cause problems on systems that are using USB hardware based on JMicron controllers.
 

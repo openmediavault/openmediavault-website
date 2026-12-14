@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.14**
+### openmediavault 0.5.14
 
 - Update locales.
 - Increase PHP post_max_size option to 25MiB.

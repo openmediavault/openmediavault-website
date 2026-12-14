@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 3.0.95**
+### openmediavault 3.0.95
 
 - Increase ‘Unit’ column size in file system quota dialog.
 - Fix calculation of CPU utilization.

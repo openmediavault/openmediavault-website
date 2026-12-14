@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.2.3**
+### openmediavault 2.2.3
 
 - Various improvements.
 - Mantis 0001501: Running smartctl from webGUI on virtio drives fails.

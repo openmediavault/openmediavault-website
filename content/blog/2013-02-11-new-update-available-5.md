@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault-netatalk 0.4.3**
+### openmediavault-netatalk 0.4.3
 
 - Update locales.
 - Fix bug in AFP::getShare RPC.

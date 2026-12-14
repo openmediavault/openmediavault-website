@@ -7,10 +7,10 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 3.0.91**
+### openmediavault 3.0.91
 
 - Mantis 0001841: Firewall rules created in random order after reboot.
 
-**openmediavault-lvm2 3.2.5**
+### openmediavault-lvm2 3.2.5
 
 - Fix issue when getting the VG device file.

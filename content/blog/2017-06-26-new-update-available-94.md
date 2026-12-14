@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 3.0.81**
+### openmediavault 3.0.81
 
 - Update locales.
 - Various improvements.

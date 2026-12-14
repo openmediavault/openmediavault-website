@@ -5,16 +5,16 @@ slug: "new-updates-available-208"
 categories: ["News"]
 ---
 
-**openmediavault 8.5.4**
+### openmediavault 8.5.4
 
 - Update i18n files.
 - Various improvements.
 
-**openmediavault-2fa-emailotp 8.0**
+### openmediavault-2fa-emailotp 8.0
 
 - Initial release.
 
-**openmediavault-2fa-totp 8.0.1**
+### openmediavault-2fa-totp 8.0.1
 
 - Update i18n files.
 - Various improvements.

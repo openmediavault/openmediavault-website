@@ -5,6 +5,6 @@ slug: "new-update-available-244"
 categories: ["News"]
 ---
 
-**openmediavault 7.0.5**
+### openmediavault 7.0.5
 
 - Issue #1736: Add support to create yearly scheduled shared folder snapshots.

@@ -5,7 +5,7 @@ slug: "new-update-available-238"
 categories: ["News"]
 ---
 
-**openmediavault 6.9.10**
+### openmediavault 6.9.10
 
 - Add omv-release-upgrade command line tool to allow users to migrate their systems to OMV7 (Sandworm) which is based on Debian 12 (Bookworm).
 - Add UTF8 support for creating SSL certs via UI.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.1.28**
+### openmediavault 2.1.28
 
 - Various improvements.
 - Mantis 0001458: Failed to scan for new devices.

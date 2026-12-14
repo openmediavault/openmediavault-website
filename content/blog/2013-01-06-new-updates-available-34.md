@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault (0.4.12)**
+### openmediavault (0.4.12)
 
 - Add Galician WebGUI language support.
 - Update locales.

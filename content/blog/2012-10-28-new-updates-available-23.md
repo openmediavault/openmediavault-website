@@ -7,11 +7,11 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.3**
+### openmediavault 0.3.3
 
 - Fix various bugs in WebGUI.
 
-**openmediavault 0.4.2**
+### openmediavault 0.4.2
 
 - Update locales.
 - Fix various bugs in WebGUI.
@@ -20,7 +20,7 @@ The following changes has been done:
 - Mantis 0000618: Disable temperature logging if temperature checks are disabled under SMART.
 - Mantis 0000628: Enable and view boot log messages.
 
-**openmediavault-clamav 0.4.2**
+### openmediavault-clamav 0.4.2
 
 - Change file permissions of logrotate config file.
 

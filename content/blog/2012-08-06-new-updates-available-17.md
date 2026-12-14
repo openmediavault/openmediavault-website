@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.0.20**
+### openmediavault 0.3.0.20
 
 - Fix bug in omv-firstaid. Setting password for WebGUI user ‘admin’ does not work.
 - Mantis 0000559: Modifying user details “breaks” SMB/CIFS access.
 
-**openmediavault-netatalk 0.3.0.6**
+### openmediavault-netatalk 0.3.0.6
 
 - Update locales.
 

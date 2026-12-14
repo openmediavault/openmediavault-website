@@ -5,7 +5,7 @@ slug: "new-update-available-119"
 categories: ["Common"]
 ---
 
-**openmediavault 4.1.19**
+### openmediavault 4.1.19
 
 - Add the ability to execute RPC code in parallel.
 - Parallelize the RPC’s to collect the S.M.A.R.T. and filesystem info.

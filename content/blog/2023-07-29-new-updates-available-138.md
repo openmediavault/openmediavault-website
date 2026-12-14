@@ -5,10 +5,10 @@ slug: "new-updates-available-138"
 categories: ["News"]
 ---
 
-**openmediavault 6.5.3**
+### openmediavault 6.5.3
 
 - Various improvements.
 
-**openmediavault-onedrive 6.2.11**
+### openmediavault-onedrive 6.2.11
 
 - Make sure the onedrive systemd unit is started only after the file systems of the shared folder is mounted.

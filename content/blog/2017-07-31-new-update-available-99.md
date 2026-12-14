@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 3.0.86**
+### openmediavault 3.0.86
 
 - Update locales.
 - Various improvements in the WebUI.

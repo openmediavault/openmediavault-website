@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.7.1**
+### openmediavault 0.3.7.1
 
 - Rename omv-dist-upgrade to omv-release-upgrade.
 

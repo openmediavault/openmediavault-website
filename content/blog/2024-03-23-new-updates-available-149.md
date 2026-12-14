@@ -5,6 +5,6 @@ slug: "new-updates-available-149"
 categories: ["News"]
 ---
 
-**openmediavault 6.9.15**
+### openmediavault 6.9.15
 
 - Several improvements (backported enhancements and fixes from OMV7).

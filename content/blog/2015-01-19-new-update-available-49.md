@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 1.10**
+### openmediavault 1.10
 
 - Update locales.
 - Mantis 0001220: SMB/CIFS guest allowed (valid list).

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 3.0.99**
+### openmediavault 3.0.99
 
 - Set correct timeout in OMV.data.proxy.Rpc.
 - Do not reload the store if it is currently performing a load operation.

@@ -5,7 +5,7 @@ slug: "new-update-available-209"
 categories: ["News"]
 ---
 
-**openmediavault 6.3.1**
+### openmediavault 6.3.1
 
 - Update locale files.
 - [Issue #1489](https://github.com/openmediavault/openmediavault/issues/1489): Add UI to manage scheduled snapshots of shared folders.

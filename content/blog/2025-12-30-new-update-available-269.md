@@ -5,6 +5,6 @@ slug: "new-update-available-269"
 categories: ["News"]
 ---
 
-**openmediavault 8.0.4**
+### openmediavault 8.0.4
 
 - Add OMV_MD_STRIPE_CACHE_SIZE environment variable to customize the `md/stripe_cache_size` setting for MD RAID5/RAID6 arrays. Defaults to 8192.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 4.1.14**
+### openmediavault 4.1.14
 
 - Update locales.
 - Issue #139: Remove deprecated smb.conf syslog setting.

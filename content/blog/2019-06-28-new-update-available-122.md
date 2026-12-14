@@ -5,7 +5,7 @@ slug: "new-update-available-122"
 categories: ["News"]
 ---
 
-**openmediavault 4.1.23**
+### openmediavault 4.1.23
 
 - Append ‘source-directory interfaces.d’ to the end of the file /etc/network/interfaces to be able to use already configured interfaces.
 - Do not write IPv6 /etc/hosts entries if IPv6 is disabled.

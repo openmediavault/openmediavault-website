@@ -5,10 +5,10 @@ slug: "new-updates-available-201"
 categories: ["News"]
 ---
 
-**openmediavault 8.2.8**
+### openmediavault 8.2.8
 
 - Add RPCs to manage environment variables.
 
-**openmediavault-envvars 8.0**
+### openmediavault-envvars 8.0
 
 - Initial release.

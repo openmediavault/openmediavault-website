@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.16**
+### openmediavault 0.5.16
 
 - Update locales.
 - Various improvements.

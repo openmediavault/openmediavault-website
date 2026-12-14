@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.1.3**
+### openmediavault 2.1.3
 
 - Update locales.
 - Switch off insecure SSL ciphers in the nginx WebGUI configuration.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 4.1.12**
+### openmediavault 4.1.12
 
 - Fix display bug in S.M.A.R.T. attributes grid.
 - Improve network interface deletion.

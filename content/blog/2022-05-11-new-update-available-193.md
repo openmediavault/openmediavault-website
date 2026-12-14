@@ -5,7 +5,7 @@ slug: "new-update-available-193"
 categories: ["News"]
 ---
 
-**openmediavault 6.0.27**
+### openmediavault 6.0.27
 
 - Update locale files.
 - Issue #1302: Add SMART support for QNAP TR-004 (non-RAID mode).

@@ -5,6 +5,6 @@ slug: "new-update-available-272"
 categories: ["News"]
 ---
 
-**openmediavault 8.2.10**
+### openmediavault 8.2.10
 
 - Issue #2184: Use the standard keyring for the Debian package repositories.

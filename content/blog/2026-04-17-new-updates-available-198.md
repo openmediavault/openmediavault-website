@@ -5,6 +5,6 @@ slug: "new-updates-available-198"
 categories: ["News"]
 ---
 
-**openmediavault 8.2.5**
+### openmediavault 8.2.5
 
 - Improve detection of hard drive serial numbers.

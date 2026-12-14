@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.1.4**
+### openmediavault 2.1.4
 
 - Update locales.
 - Various improvements.

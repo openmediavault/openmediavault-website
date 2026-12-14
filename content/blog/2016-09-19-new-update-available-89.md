@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.2.8**
+### openmediavault 2.2.8
 
 - Various improvements.
 - Fix bug in OMVNetworkInterface::getState().

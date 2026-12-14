@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 4.1.9**
+### openmediavault 4.1.9
 
 - Update locales.
 - Issue #128: Fix column widths in S.M.A.R.T. tables.

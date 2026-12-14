@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 4.1.7**
+### openmediavault 4.1.7
 
 - Update locales.
 - Fix bug in Postfix when using port 465 (SSL/TLS).
@@ -21,7 +21,7 @@ The following changes were made:
 - Fix the pattern attribute in the JSON schemas according to the ECMA 262
   regular expression dialect.
 
-**openmediavault-nut 4.0.13**
+### openmediavault-nut 4.0.13
 
 - Update locales.
 - Issue #110: No UPS voltage graphs.

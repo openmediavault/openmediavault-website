@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.5.30**
+### openmediavault 0.5.30
 
 - Update locales.
 - Fix ExtJS bug EXTJSIV-10029 introduced by Mantis 0000936, see http://www.sencha.com/forum/showthread.php?264958 for more information.

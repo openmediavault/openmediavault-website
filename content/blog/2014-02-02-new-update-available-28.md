@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault-nut 0.5.8**
+### openmediavault-nut 0.5.8
 
 - Mantis 0000972: No NUT/UPS logs redirected to /var/log/nut.log.
 

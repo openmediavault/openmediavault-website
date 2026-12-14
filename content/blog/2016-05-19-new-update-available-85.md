@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.2.4**
+### openmediavault 2.2.4
 
 - Various improvements and bugfixes.
 - Mantis 0001519: Using quotation marks with the `OMV_NFSD_MOUNTDOPTS` option will not work as expected.

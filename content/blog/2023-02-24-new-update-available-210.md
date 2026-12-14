@@ -5,7 +5,7 @@ slug: "new-update-available-210"
 categories: ["News"]
 ---
 
-**openmediavault 6.3.1**
+### openmediavault 6.3.1
 
 - Update locale files.
 - Issue #1490: Support SMB shadow copies for home directories when the shared folder is located on a BTRFS file system.

@@ -5,13 +5,13 @@ slug: "update-openmediavault-0-3-0-3-available"
 categories: ["News"]
 ---
 
-**openmediavault 0.3.0.3**
+### openmediavault 0.3.0.3
 
 - Fix bug when refreshing graphs.
 - Add directory browser to select the shared folder path interactively.
 - Mantis 0000428: Allow more characters in share names. The SMB/CIFS file/directory naming convention is used for this.
 
-**openmediavault 0.3.0.2**
+### openmediavault 0.3.0.2
 
 - Fix bug when sending a test email.
 - Display loading text while comboboxes are loading their data.

@@ -5,7 +5,7 @@ slug: "new-update-available-198"
 categories: ["News"]
 ---
 
-**openmediavault 6.0.37**
+### openmediavault 6.0.37
 
 - Various UI improvements.
 - Issue #1379: Choosing a path in the shared folder form field does not mark the form as dirty.

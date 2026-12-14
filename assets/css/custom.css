@@ -155,8 +155,6 @@
   --omv-bg: #ffffff;
   --omv-card-bg: #eff4f7; /* M3 surface-container-low (neutral 96), as mat-card in the WebUI */
   --omv-card-icon-bg: #e4e9ec; /* M3 surface-container-high (neutral 92) */
-  --omv-nav-bg: #5dacdf;
-  --omv-nav-hover: #4a9ecf;
   /* Material 3 roles of the OMV WebUI: surface, on-surface-variant, secondary-container */
   --omv-header-bg: #f5fafd;
   --omv-header-fg: #41474e;
@@ -168,9 +166,15 @@
   --omv-header-height: 64px; /* Workbench: 4rem */
   --omv-header-line: 4px; /* Workbench: accent line 0.25rem */
   --omv-logo: #41474e; /* M3 on-surface-variant (neutral-variant 30), as the logo in the OMV WebUI */
-  --omv-footer-bg: var(--omv-nav-bg);
-  --omv-footer-link: #fff;
+  --omv-footer-bg: var(--omv-header-menu-bg); /* M3 surface-container */
+  --omv-footer-link: var(--omv-text-muted);
   --omv-container: 1120px;
+  --omv-font: "Inter", sans-serif;
+  /* Type roles on the M3 type scale (`font` shorthand); phones step one size down, see Typography */
+  --omv-font-page-title: 400 36px/44px var(--omv-font); /* M3 display-small */
+  --omv-font-section-title: 400 28px/36px var(--omv-font); /* M3 headline-medium */
+  --omv-font-subsection-title: 400 22px/28px var(--omv-font); /* M3 title-large */
+  --omv-font-item-title: 500 16px/24px var(--omv-font); /* M3 title-medium */
 
   /* Modern soft elevation */
   /* M3 elevation: key shadow (30%) + ambient shadow (15%), levels 1-3 */
@@ -217,8 +221,6 @@ html.dark {
   --omv-bg: rgb(var(--color-neutral-800));
   --omv-card-bg: #121c28; /* M3 surface-container-low (dark neutral 10) */
   --omv-card-icon-bg: #212b37; /* M3 surface-container-high (dark neutral 17) */
-  --omv-nav-bg: #164f77;
-  --omv-nav-hover: #1f6190;
   --omv-header-bg: #0a141f; /* M3 surface (dark neutral 6) */
   --omv-header-fg: #b7c8de;
   --omv-header-hover: rgba(217, 227, 243, 0.08);
@@ -226,7 +228,6 @@ html.dark {
   --omv-header-current-fg: #d2e5f3;
   --omv-header-menu-bg: #16202c; /* M3 surface-container (dark neutral 12) */
   --omv-logo: #b7c8de; /* M3 on-surface-variant (dark neutral-variant 80) */
-  --omv-footer-bg: var(--omv-nav-bg);
   --omv-hero-bg: #0f3a56;
   --omv-hero-fg: #fff;
   --omv-hero-fg-soft: rgba(255, 255, 255, 0.86);
@@ -256,13 +257,13 @@ body[class] {
   max-width: none;
   margin: 0;
   padding: 0;
-  font-family: "Inter", sans-serif;
+  font-family: var(--omv-font);
   font-size: 16px;
   line-height: 1.5;
   color: var(--omv-text);
   background: var(--omv-bg);
 }
-body button, body input { font-family: "Inter", sans-serif; }
+body button, body input { font-family: var(--omv-font); }
 body > header { display: contents; }
 
 a, a:visited { color: var(--omv-link); transition: color 150ms; }
@@ -323,7 +324,7 @@ a:hover, a:focus, a:active { color: var(--omv-link-hover); }
 
 /* M3 text button: no container, 8% state layer on hover */
 .button.text { padding: 9px 16px; background: transparent !important; color: var(--btn-text-fg) !important; }
-.button.text:hover { background: color-mix(in srgb, var(--btn-text-fg) 8%, transparent) !important; color: var(--btn-text-fg) !important; }
+.button.text:hover, .omv-post-card:hover .omv-post-more .button { background: color-mix(in srgb, var(--btn-text-fg) 8%, transparent) !important; color: var(--btn-text-fg) !important; }
 /* current page in the pager: same as the active menu item */
 .button.text.current, .button.text.current:hover { background: var(--omv-header-current) !important; color: var(--omv-header-current-fg) !important; cursor: default; }
 
@@ -460,7 +461,7 @@ html.dark .omv-dark-hide { display: none !important; }
   max-width: 850px;
   margin: 0 auto 20px;
   font-size: clamp(36px, 5.5vw, 57px);
-  font-weight: 600;
+  font-weight: 400; /* M3 display */
   line-height: 1.2;
   color: var(--omv-hero-fg);
 }
@@ -509,32 +510,35 @@ body .article-content > :last-child { margin-bottom: 0; }
 /* Typography */
 .prose, .omv-home, .omv-post-content { font-size: 16px; line-height: 1.5; color: var(--omv-text); max-width: none; }
 .prose :where(p), .omv-home p, .omv-post-content p { margin: 0 0 1.5em; }
-.prose :where(ul, ol), .omv-home ul, .omv-post-content ul, .omv-post-content ol { margin: 0 0 1.5em 3em; padding: 0; }
+.prose :where(ul, ol), .omv-home ul, .omv-post-content ul, .omv-post-content ol { margin: 0 0 1.5em 1.5em; padding: 0; }
+/* nested lists and paragraphs of loose lists sit tight, as in a normal list */
+:is(.prose, .omv-home, .omv-post-content) li > :is(p, ul, ol) { margin-bottom: 0; }
 .omv-home ul, .omv-post-content ul { list-style: disc; }
 .omv-post-content ol { list-style: decimal; }
 .prose :where(li), .omv-home li, .omv-post-content li { margin: 0; padding: 0; }
 .prose :where(li)::marker { color: inherit; }
-.prose h1, .omv-home h1, #single_header h1 { font-size: 36px; font-weight: 300; line-height: 44px; margin: 0 0 20px; letter-spacing: normal; color: var(--omv-text); }
+.prose h1, #single_header h1 { font: var(--omv-font-page-title); margin: 0 0 20px; letter-spacing: normal; color: var(--omv-text); }
 #single_header { margin: 0 0 34px; }
 #single_header h1 { margin: 0; }
 #single_header > div { display: none; }
-.prose h2, .omv-section-header h2 { font-size: 28px; font-weight: 300; line-height: 36px; margin: 0 0 20px; letter-spacing: normal; color: var(--omv-text); }
-/* Post content headings sit one step below the post title: ## = M3 title-large, ### = title-medium */
-.prose h3, .omv-post-content :is(h1, h2) { font-size: 22px; font-weight: 400; line-height: 28px; margin: 0 0 20px; color: var(--omv-text); }
-.prose h4, .omv-post-content :is(h3, h4) { font-size: 16px; font-weight: 500; line-height: 24px; margin: 0 0 20px; color: var(--omv-text); }
+.prose h2, .omv-section-header h2 { font: var(--omv-font-section-title); margin: 0 0 20px; letter-spacing: normal; color: var(--omv-text); }
+/* Post content headings sit one step below the post title */
+.prose h3, .omv-post-content :is(h1, h2) { font: var(--omv-font-subsection-title); margin: 0 0 20px; color: var(--omv-text); }
+.prose h4, .omv-post-content :is(h3, h4), .omv-footer-widgets h4 { font: var(--omv-font-item-title); letter-spacing: 0.15px; margin: 0 0 20px; color: var(--omv-text); }
 .prose strong, .omv-post-content strong { font-weight: 700; color: inherit; }
-/* Paragraphs that consist only of bold text act as small titles (e.g. package names in news posts): M3 title-medium */
-.omv-post-content p > strong:only-child { font-weight: 600; }
 .prose a, .omv-post-content a { font-weight: inherit; text-decoration: none; }
 .prose img, .omv-post-content img { border-radius: var(--omv-radius); }
-/* Section headings in page content (`#`/`##` in Markdown) are section-sized like "Features" on the home page; weight 400 = M3 headline */
-.article-content :is(h1, h2) { font-size: 28px; line-height: 36px; margin: 40px 0 20px; font-weight: 400; }
-.article-content :is(h3, h4), .omv-post-content :is(h1, h2, h3, h4) { margin: 32px 0 16px; }
+/* Section headings in page content (`#`/`##` in Markdown) are section-sized like "Features" on the home page */
+.article-content :is(h1, h2) { font: var(--omv-font-section-title); margin: 40px 0 20px; }
+.article-content :is(h3, h4), .omv-post-content :is(h1, h2) { margin: 32px 0 16px; }
+/* e.g. package names in release posts */
+.omv-post-content :is(h3, h4) { margin: 24px 0 8px; }
 :is(.article-content, .omv-post-content) > :is(h1, h2, h3, h4):first-child, .article-content > .omv-ad + :is(h1, h2, h3) { margin-top: 0; }
 @media (max-width: 768px) {
-  .prose h1, .omv-home h1, #single_header h1 { font-size: 32px; line-height: 40px; }
-  .prose h2, .omv-section-header h2 { font-size: 24px; line-height: 32px; }
-  .article-content :is(h1, h2) { font-size: 24px; line-height: 32px; }
+  :root {
+    --omv-font-page-title: 400 32px/40px var(--omv-font); /* M3 headline-large */
+    --omv-font-section-title: 400 24px/32px var(--omv-font); /* M3 headline-small */
+  }
 }
 
 /* Home page sections */
@@ -565,7 +569,7 @@ body .article-content > :last-child { margin-bottom: 0; }
 .omv-card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
 .omv-card-icon { display: inline-flex; flex: none; color: var(--omv-text); }
 .omv-card-icon svg { width: 28px; height: 28px; }
-.omv-card .omv-card-title { margin: 0; font-size: 22px; font-weight: 400; line-height: 28px; color: var(--omv-text); }
+.omv-card .omv-card-title { margin: 0; font: var(--omv-font-subsection-title); color: var(--omv-text); }
 .omv-card .omv-card-body > :last-child { margin-bottom: 0; }
 .omv-card-body p { margin: 0 0 1em; }
 .omv-card .omv-card-body ul { margin: 0 0 1em; padding-left: 1.25em; list-style: disc; }
@@ -584,16 +588,15 @@ body .article-content > :last-child { margin-bottom: 0; }
 }
 
 /* News posts & pager */
-.omv-post .omv-post-title { margin: 0; font-size: 28px; font-weight: 300; line-height: 36px; color: var(--omv-text); }
-.omv-post-single .omv-post-title { font-size: 36px; line-height: 44px; }
+.omv-post .omv-post-title { margin: 0; font: var(--omv-font-section-title); color: var(--omv-text); }
+.omv-post-single .omv-post-title { font: var(--omv-font-page-title); }
 .omv-post-home .omv-post-title { margin-bottom: 9px; }
 .omv-post-title a, .omv-post-title a:visited { color: inherit; text-decoration: none; }
-.omv-post-meta, .omv-post-footer { font-size: 85%; line-height: 1.5; color: var(--omv-meta); }
+/* M3 body-medium */
+.omv-post-meta, .omv-post-footer { font-size: 14px; line-height: 20px; letter-spacing: 0.25px; color: var(--omv-meta); }
 .omv-post-meta { margin-top: 0.4em; }
 .omv-post-content { margin-top: 1.6em; }
 .omv-post-content > :last-child { margin-bottom: 0; }
-.omv-post-content > p:has(> strong:only-child) { margin: 1em 0 0.5em; }
-.omv-post-content > p:first-child { margin-top: 0; }
 .omv-post-content code { font-size: 0.9em; }
 .omv-post-footer { margin-top: 2em; }
 .omv-post-footer a, .omv-post-footer a:visited { color: var(--omv-meta); text-decoration: none; }
@@ -613,27 +616,25 @@ body .article-content > :last-child { margin-bottom: 0; }
 .omv-post-card .omv-post-title a::after { content: ""; position: absolute; inset: 0; }
 .omv-post-card .omv-post-content :is(a, code, pre), .omv-post-card .omv-chip { position: relative; z-index: 1; }
 .omv-post-card .omv-post-content { --omv-card-bg: var(--omv-card-icon-bg); } /* code blocks */
+.omv-post-more { margin: 16px 0 0; text-align: right; } /* M3 card action: text button at the end */
 .omv-pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding-top: 40px; border-top: 1px solid var(--omv-corporate-default); }
 .omv-pager .button { min-width: 40px; padding: 9px 16px; }
 .omv-pager-gap { padding: 0 4px; color: var(--omv-meta); }
-.omv-archive-title { margin: 0 0 40px; font-size: 36px; font-weight: 300; line-height: 44px; }
+.omv-archive-title { margin: 0 0 40px; font: var(--omv-font-page-title); }
 @media (max-width: 768px) {
-  .omv-post .omv-post-title { font-size: 24px; line-height: 32px; }
-  .omv-post-single .omv-post-title { font-size: 32px; line-height: 40px; }
   .omv-post-card { padding: 22px; }
 }
 
 /* Footer */
 .omv-footer { margin-top: auto; }
-.omv-footer-widgets { background: var(--omv-footer-bg); padding: 48px 0; }
+.omv-footer-widgets { background: var(--omv-footer-bg); padding: 48px 0; border-top: var(--omv-header-line) solid var(--omv-header-border); }
 .omv-footer-inner { display: grid; grid-template-columns: repeat(3, 1fr); max-width: var(--omv-container); margin: 0 auto; padding-right: 40px; }
 .omv-footer-widgets section { padding: 0 40px; }
-.omv-footer-widgets h4 { margin: 0 0 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.5; color: #fff; opacity: 0.9; }
 .omv-footer-widgets ul { margin: 0; padding: 0; list-style: none; }
 .omv-footer-widgets li { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }
 .omv-footer-widgets li:last-child { margin-bottom: 0; }
 .omv-footer-widgets a, .omv-footer-widgets a:visited { color: var(--omv-footer-link) !important; text-decoration: none; transition: color 150ms; }
-.omv-footer-widgets a:hover { color: #fff !important; text-decoration: underline; text-underline-offset: 3px; }
+.omv-footer-widgets a:hover { color: var(--omv-link-hover) !important; text-decoration: underline; text-underline-offset: 3px; }
 .omv-footer-icon { display: inline-flex; vertical-align: -0.1em; margin-right: 6px; }
 .omv-footer-icon svg { width: 1.1em; height: 1.1em; }
 @media (max-width: 768px) {
@@ -645,6 +646,9 @@ body .article-content > :last-child { margin-bottom: 0; }
 .highlight-wrapper { box-shadow: none; margin: 0 0 1.5em; border-radius: var(--omv-radius); overflow: hidden; }
 .highlight-wrapper pre { padding: 20px; border-radius: 0; }
 .chroma, .highlight-wrapper pre, html.dark .chroma, html.dark .highlight-wrapper pre { background-color: var(--omv-card-bg); }
+/* plain text blocks (checksums, keys) wrap instead of scrolling */
+.highlight code[data-lang="text"] { min-width: 0; }
+.highlight code[data-lang="text"] .line { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
 .prose :where(code):not(pre code) { padding: 0.15em 0.4em; background: var(--omv-card-icon-bg); color: inherit; border-radius: 4px; }
 
 /* Screenshot gallery */

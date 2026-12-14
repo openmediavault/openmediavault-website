@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.4.21**
+### openmediavault 0.4.21
 
 - Add OMVDeviceMapperDevice class to fix OMVStorageDeviceFactory::get() issue.
 

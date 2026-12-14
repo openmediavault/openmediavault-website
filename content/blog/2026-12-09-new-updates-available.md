@@ -5,7 +5,7 @@ slug: "new-updates-available-857ea140"
 categories: ["News"]
 ---
 
-**openmediavault 8.8.4**
+### openmediavault 8.8.4
 
 - Add support for ECDSA SSH keys. New SSH certificates can be created as RSA (3072/4096 bit) or ECDSA (P-384/P-521), with ECDSA  P-384 being the new default. Ed25519 is no longer offered.
 - Fix default hour of the SMART scheduled test form.
@@ -14,6 +14,6 @@ categories: ["News"]
 - Issue #2312: Show long shared folder names, devices and paths completely in tooltips.
 - Issue #2356: Harden default sshd settings X11Forwarding and LoginGraceTime.
 
-**openmediavault-md 8.1.10**
+### openmediavault-md 8.1.10
 
 - Issue #2358: Re-enable the `mdcheck_start` and `mdcheck_continue` timers.

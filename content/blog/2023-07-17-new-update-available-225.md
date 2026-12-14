@@ -5,7 +5,7 @@ slug: "new-update-available-225"
 categories: ["News"]
 ---
 
-**openmediavault 6.5.0**
+### openmediavault 6.5.0
 
 - Add ability to specify the supported NFS protocol versions.
 - Improve Debian security repository cleanup.

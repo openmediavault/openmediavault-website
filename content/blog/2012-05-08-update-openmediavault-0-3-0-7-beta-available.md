@@ -5,7 +5,7 @@ slug: "update-openmediavault-0-3-0-7-beta-available"
 categories: ["News"]
 ---
 
-**openmediavault 0.3.0.7**
+### openmediavault 0.3.0.7
 
 - Update locales.
 - Request confirmation from the user before installing new plugins.
@@ -13,11 +13,11 @@ categories: ["News"]
 - Check for duplicates before storing network interface configuration object.
 - Mantis 0000447: Reorder login dialog fields.
 
-**openmediavault-lvm2 0.3.0.3**
+### openmediavault-lvm2 0.3.0.3
 
 - Fix error message when extending a volume group.
 
-**openmediavault-nut 0.3.0.3**
+### openmediavault-nut 0.3.0.3
 
 - Mantis 0000445: Update upsd.conf after a network interface has been modified. This is only necessary if remote monitoring is enabled.
 

@@ -5,6 +5,6 @@ slug: "new-update-available-226"
 categories: ["News"]
 ---
 
-**openmediavault 6.5.2**
+### openmediavault 6.5.2
 
 - Upgrade Salt to version 3006.0.

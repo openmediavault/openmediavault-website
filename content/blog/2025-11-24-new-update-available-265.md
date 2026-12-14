@@ -5,7 +5,7 @@ slug: "new-update-available-265"
 categories: ["News"]
 ---
 
-**openmediavault 7.7.22**
+### openmediavault 7.7.22
 
 - Fix NFS configuration issue when `insecure` option is used in a share.
 - Several backported improvements.

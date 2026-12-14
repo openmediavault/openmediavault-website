@@ -5,6 +5,6 @@ slug: "new-update-available-252"
 categories: ["News"]
 ---
 
-**openmediavault-onedrive 7.1.4**
+### openmediavault-onedrive 7.1.4
 
 - Remove package owned onedrive systemd unit file.

@@ -5,7 +5,7 @@ slug: "new-update-available-263"
 categories: ["News"]
 ---
 
-**openmediavault 7.7.15**
+### openmediavault 7.7.15
 
 - Update locale files.
 - Adapt to wsdd-server 0.8 package.

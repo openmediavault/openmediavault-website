@@ -5,6 +5,6 @@ slug: "new-updates-available-192"
 categories: ["News"]
 ---
 
-**openmediavault 8.1.5**
+### openmediavault 8.1.5
 
 - Improve dark mode theme.

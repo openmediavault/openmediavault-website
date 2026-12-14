@@ -5,7 +5,7 @@ slug: "update-openmediavault-0-3-0-4-beta-available"
 categories: ["News"]
 ---
 
-**openmediavault 0.3.0.4**
+### openmediavault 0.3.0.4
 
 - Add ability to import groups via CSV.
 - Fix bugs related to system messages WebGUI.

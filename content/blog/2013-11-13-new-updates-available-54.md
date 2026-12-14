@@ -7,16 +7,16 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.20**
+### openmediavault 0.5.20
 
 - Update locales.
 - Add support for Linux Device Mapper devices in new storage backend.
 
-**openmediavault-lvm2 0.5.5**
+### openmediavault-lvm2 0.5.5
 
 - Mantis 0000895: Mutiple LVM logical volumes.
 
-**openmediavault-usbbackup 0.5.8**
+### openmediavault-usbbackup 0.5.8
 
 - Update locales.
 - Adapt plugin to framework changes.

@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 1.3**
+### openmediavault 1.3
 
 - Update locales.
 - Improve framework.
 
-**openmediavault-lvm2 1.1**
+### openmediavault-lvm2 1.1
 
 - Update locales.
 - Mantis 0001204: Add support for pvresize.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 3.0.82**
+### openmediavault 3.0.82
 
 - Update locales.
 - Various improvements.

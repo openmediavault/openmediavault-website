@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 4.1.11**
+### openmediavault 4.1.11
 
 - Update locales.
 - Various CSS improvements.

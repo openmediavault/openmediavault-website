@@ -5,7 +5,7 @@ slug: "update-openmediavault-0-3-0-5-beta-available"
 categories: ["News"]
 ---
 
-**openmediavault 0.3.0.5**
+### openmediavault 0.3.0.5
 
 - Redirect rsyncd syslog messages to rsyncd.log.
 - Add ability to view rsyncd logs via WebGUI.

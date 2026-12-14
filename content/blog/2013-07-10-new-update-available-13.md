@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.4.34**
+### openmediavault 0.4.34
 
 - Improve WebGUI user validation.
 - Display an information dialog after the RAID has been created.

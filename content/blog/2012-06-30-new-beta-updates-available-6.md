@@ -7,13 +7,13 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.0.16**
+### openmediavault 0.3.0.16
 
 - Update locales.
 - Sort directory list in shared folder ACL and directoty chooser dialog.
 - Mantis 0000528: Add missing DNS-SD implementation to the SSH service RPC.
 
-**openmediavault-clamav 0.3.0.6**
+### openmediavault-clamav 0.3.0.6
 
 - Fix bug when showing the log file.
 

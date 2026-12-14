@@ -5,7 +5,7 @@ slug: "new-update-available-243"
 categories: ["News"]
 ---
 
-**openmediavault-k8s 7.1.0**
+### openmediavault-k8s 7.1.0
 
 - Use a PHP template engine to implement a DSL that allows users to access data from the configuration database and other system information inside their recipes. Right at the moment the following functions are supported: `hostname`, `domain`, `fqdn`, `uid`, `gid`, tz, `sharedfolder_path`, `conf_get`.
 

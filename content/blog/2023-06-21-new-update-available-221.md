@@ -5,7 +5,7 @@ slug: "new-update-available-221"
 categories: ["News"]
 ---
 
-**openmediavault 6.4.5**
+### openmediavault 6.4.5
 
 - Disable smtpd in Postfix. It is not necessary in sent-only satellite mode.
 - Workaround bug in SaltStack `pkg.del_repo` module.

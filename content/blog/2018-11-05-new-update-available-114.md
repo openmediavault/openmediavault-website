@@ -7,7 +7,7 @@ categories: ["Common"]
 
 The following changes were made:
 
-**openmediavault 4.1.13**
+### openmediavault 4.1.13
 
 - Update locales.
 - Fix various issues found by the lgtm.com project.

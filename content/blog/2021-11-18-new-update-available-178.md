@@ -5,7 +5,7 @@ slug: "new-update-available-178"
 categories: ["News"]
 ---
 
-**openmediavault 6.0.3**
+### openmediavault 6.0.3
 
 - Various improvements.
 - Fix a bug in ‘Storage | Disks’ page when clicking an action button.

@@ -5,7 +5,7 @@ slug: "new-update-available-157"
 categories: ["News"]
 ---
 
-**openmediavault 5.5.20**
+### openmediavault 5.5.20
 
 - Improved PHP and Python block device and filesystem implementation. Re-add usage of /dev/disk/by-uuid device files for all filesystems (except BTRFS) to workaround problems with JMicron based USB enclosures.
 - Issue #894: Disabled cron jobs are still executed.

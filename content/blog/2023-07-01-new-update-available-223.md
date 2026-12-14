@@ -5,7 +5,7 @@ slug: "new-update-available-223"
 categories: ["News"]
 ---
 
-**openmediavault-onedrive 6.2.9**
+### openmediavault-onedrive 6.2.9
 
 - Update locales.
 - Add option to specify the user that is used to run the onedrive service. All synchronized files and directories will be owned by this user. Defaults to `onedrive`.

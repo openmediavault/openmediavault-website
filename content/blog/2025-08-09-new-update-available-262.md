@@ -5,7 +5,7 @@ slug: "new-update-available-262"
 categories: ["News"]
 ---
 
-**openmediavault 7.7.14**
+### openmediavault 7.7.14
 
 - Update locale files.
 - Make sure specific domain names, e.g. `local` or `test`, can’t be applied via RPC.

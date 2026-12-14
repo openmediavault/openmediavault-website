@@ -5,7 +5,7 @@ slug: "new-update-available-273"
 categories: ["News"]
 ---
 
-**openmediavault 8.2.13**
+### openmediavault 8.2.13
 
 - Hardening omv-env tool.
 - Fix a bug related to searching on datatable pages.

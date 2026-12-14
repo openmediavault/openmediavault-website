@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 1.9**
+### openmediavault 1.9
 
 - Update locales.
 - Fix ‘Gateway 502’ error after manual installation of OMV.

@@ -5,7 +5,7 @@ slug: "new-update-available-163"
 categories: ["News"]
 ---
 
-**openmediavault 5.6.3**
+### openmediavault 5.6.3
 
 - Install security updates automatically. This can be disabled via the OMV_CRONAPT_SECURITY_UPGRADES_ENABLED environment variable.
 - Send an email to the administrator if the system needs to be rebooted to complete a package upgrade.

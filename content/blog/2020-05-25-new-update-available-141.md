@@ -5,7 +5,7 @@ slug: "new-update-available-141"
 categories: ["News"]
 ---
 
-**openmediavault 5.5.0**
+### openmediavault 5.5.0
 
 - Update locales.
 - Improve PHP network interface code.

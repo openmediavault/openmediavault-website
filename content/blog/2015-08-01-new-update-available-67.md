@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.1.6**
+### openmediavault 2.1.6
 
 - Update locales.
 - Improve config scripts.

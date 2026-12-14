@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.1.7**
+### openmediavault 2.1.7
 
 - Update locales.
 - Mantis 0001370: Multiple identical HDDs treated as one. Modify sort algorithm in the OMVStorageDeviceAbstract::getDeviceFileById() method.

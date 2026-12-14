@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.0.23**
+### openmediavault 0.3.0.23
 
 - Various code improvements.
 - Update locales.
@@ -30,14 +30,14 @@ The following changes has been done:
 - Code was modified to meet the coding guidelines.
 - Mantis 0000581: Add deb-triggers ‘update-locale’ and ‘update-fileperms’ to replace omv_install_locale and omv_install_fixperms in postinst scripts.
 
-**openmediavault-lvm2 0.3.0.8**
+### openmediavault-lvm2 0.3.0.8
 
 - Update locales.
 - Code was modified to meet the coding guidelines.
 - Improve create/extend logical volume dialogs.
 - Mantis 0000581: Add deb-triggers ‘update-locale’ and ‘update-fileperms’ to replace omv_install_locale and omv_install_fixperms in postinst scripts.
 
-**openmediavault-route 0.3.0.1**
+### openmediavault-route 0.3.0.1
 
 - Update locales.
 

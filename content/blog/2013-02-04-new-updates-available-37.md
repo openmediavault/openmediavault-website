@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.4.18**
+### openmediavault 0.4.18
 
 - Update locales.
 - Enable ‘Close’ button in ExecCmdDialog if the ‘Stop’ RPC fails.

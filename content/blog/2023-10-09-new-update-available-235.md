@@ -5,7 +5,7 @@ slug: "new-update-available-235"
 categories: ["News"]
 ---
 
-**openmediavault 6.9.3**
+### openmediavault 6.9.3
 
 - Update locale files.
 - Relocate `Logout` option to user settings menu.

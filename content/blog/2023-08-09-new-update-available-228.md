@@ -5,7 +5,7 @@ slug: "new-update-available-228"
 categories: ["News"]
 ---
 
-**openmediavault 6.5.7**
+### openmediavault 6.5.7
 
 - Various improvements.
 - Remove useless Salt state `omv.setup.resolvconf`.

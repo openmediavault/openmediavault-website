@@ -5,7 +5,7 @@ slug: "new-update-available-155"
 categories: ["News"]
 ---
 
-**openmediavault 5.5.18**
+### openmediavault 5.5.18
 
 - Update locales.
 - Fix bug in omv-mkaptidx.

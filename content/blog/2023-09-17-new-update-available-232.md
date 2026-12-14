@@ -5,7 +5,7 @@ slug: "new-update-available-232"
 categories: ["News"]
 ---
 
-**openmediavault 6.9.0**
+### openmediavault 6.9.0
 
 - Update locale files.
 - Fix UI regression. Hide form fields that should be hidden.

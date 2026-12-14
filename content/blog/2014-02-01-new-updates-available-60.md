@@ -7,17 +7,17 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.33**
+### openmediavault 0.5.33
 
 - Update locales.
 - Mantis 0000969: Sortable Columns do not work everywhere in the WebGUI.
 
-**openmediavault-clamav 0.5.9**
+### openmediavault-clamav 0.5.9
 
 - Update locales.
 - Fix and improve various display issues in WebGUI.
 
-**openmediavault-nut 0.5.7**
+### openmediavault-nut 0.5.7
 
 - Update locales.
 - Mantis 0000958: Display NUT syslog messages in WebGUI.

@@ -5,7 +5,7 @@ slug: "new-update-available-267"
 categories: ["News"]
 ---
 
-**openmediavault 8.0.2**
+### openmediavault 8.0.2
 
 - Improve cpupower deployment.
 - Fix postfix issue.

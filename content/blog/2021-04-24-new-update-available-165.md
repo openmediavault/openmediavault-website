@@ -5,7 +5,7 @@ slug: "new-update-available-165"
 categories: ["News"]
 ---
 
-**openmediavault 5.6.5**
+### openmediavault 5.6.5
 
 - Update locales.
 - Fix permission-policy configuration in nginx.

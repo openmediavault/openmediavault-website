@@ -5,13 +5,13 @@ slug: "new-updates-available-176"
 categories: ["News"]
 ---
 
-**openmediavault 7.7.13-2**
+### openmediavault 7.7.13-2
 
 - Update locale files.
 - Ignore `~/.toprc` when fetching `top` stats.
 - Several UI improvements for plugins.
 
-**openmediavault-k8s 7.4.11-2**
+### openmediavault-k8s 7.4.11-2
 
 - Update locale files.
 - Add dashboard widgets.

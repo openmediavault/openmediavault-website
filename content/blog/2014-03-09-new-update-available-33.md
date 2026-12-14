@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.39**
+### openmediavault 0.5.39
 
 - Update locales.
 - Improve S.M.A.R.T. WebGUI and RPC backend.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 0.5.26**
+### openmediavault 0.5.26
 
 - Update locales.
 - Add chinese (China) language support.
@@ -15,7 +15,7 @@ The following changes were made:
 - Add ‘System | Update Manager | Settings’ page.
 - Mantis 0000923: Filesystems does not show new filesystems.
 
-**openmediavault-owncloud 0.5.6 (BETA)**
+### openmediavault-owncloud 0.5.6 (BETA)
 
 - Update locales.
 - Enhance config and WebGUI to define a shared folder which is used as data directory. This option is required. It is recommended to create a seperate shared folder to be used as data directory.
