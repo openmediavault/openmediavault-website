@@ -612,7 +612,6 @@ body .article-content > :last-child { margin-bottom: 0; }
 /* Posts in lists (blog, home) are cards. The title link is stretched over the card, so a click anywhere opens the post. Links, code and chips stay on top to remain clickable and copyable. */
 .omv-post-card { position: relative; margin-bottom: 24px; padding: 24px 28px; background: var(--omv-card-bg); border-radius: var(--omv-radius); transition: background-color 150ms; }
 .omv-post-card:hover { background: color-mix(in srgb, var(--omv-text) 6%, var(--omv-card-bg)); }
-.omv-post-card:hover .omv-post-title a { color: var(--omv-link); }
 .omv-post-card:has(.omv-post-title a:focus-visible) { outline: 2px solid var(--omv-link); }
 .omv-post-card .omv-post-title a { outline: none; }
 .omv-post-card .omv-post-title a::after { content: ""; position: absolute; inset: 0; }
