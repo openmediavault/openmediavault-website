@@ -219,8 +219,8 @@ html.dark {
   --omv-border: #38485a; /* M3 outline-variant (dark neutral-variant 30) */
   --omv-meta: #d3e4fb;
   --omv-bg: rgb(var(--color-neutral-800));
-  --omv-card-bg: #121c28; /* M3 surface-container-low (dark neutral 10) */
-  --omv-card-icon-bg: #212b37; /* M3 surface-container-high (dark neutral 17) */
+  --omv-card-bg: #212b37; /* M3 surface-container-high (dark neutral 17), as mat-card in the WebUI */
+  --omv-card-icon-bg: #2c3642; /* M3 surface-container-highest (dark neutral 22) */
   --omv-header-bg: #0a141f; /* M3 surface (dark neutral 6) */
   --omv-header-fg: #d3e4fb;
   --omv-header-hover: rgba(217, 227, 243, 0.08);
@@ -338,7 +338,7 @@ a:hover, a:focus, a:active { color: var(--omv-link-hover); }
   border-bottom: var(--omv-header-line) solid var(--omv-header-border);
   transition: background-color 200ms;
 }
-/* M3 top app bar: surface-container-low (card background) once the content scrolls beneath it */
+/* M3 top app bar: card background once the content scrolls beneath it */
 .omv-nav.scrolled { background: var(--omv-card-bg); }
 .omv-nav-inner {
   position: relative;
