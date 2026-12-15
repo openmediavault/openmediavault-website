@@ -175,6 +175,7 @@
   --omv-font-section-title: 400 28px/36px var(--omv-font); /* M3 headline-medium */
   --omv-font-subsection-title: 400 22px/28px var(--omv-font); /* M3 title-large */
   --omv-font-item-title: 500 16px/24px var(--omv-font); /* M3 title-medium */
+  --omv-font-hero-title: 400 45px/52px var(--omv-font); /* M3 display-medium */
 
   /* Modern soft elevation */
   /* M3 elevation: key shadow (30%) + ambient shadow (15%), levels 1-3 */
@@ -460,9 +461,9 @@ html.dark .omv-dark-hide { display: none !important; }
 .omv-hero-title {
   max-width: 850px;
   margin: 0 auto 20px;
-  font-size: clamp(36px, 5.5vw, 57px);
-  font-weight: 400; /* M3 display */
-  line-height: 1.2;
+  font: var(--omv-font-hero-title);
+  text-transform: uppercase; /* brand choice, M3 sets display text in sentence case */
+  text-wrap: balance;
   color: var(--omv-hero-fg);
 }
 .omv-hero-subtitle { max-width: 680px; margin: 0 auto 12px; font-size: 20px; line-height: 1.5; color: var(--omv-hero-fg); }
@@ -538,6 +539,7 @@ body .article-content > :last-child { margin-bottom: 0; }
   :root {
     --omv-font-page-title: 400 32px/40px var(--omv-font); /* M3 headline-large */
     --omv-font-section-title: 400 24px/32px var(--omv-font); /* M3 headline-small */
+    --omv-font-hero-title: 400 32px/40px var(--omv-font); /* M3 headline-large */
   }
 }
 
