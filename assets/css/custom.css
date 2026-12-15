@@ -616,7 +616,7 @@ body .article-content > :last-child { margin-bottom: 0; }
 .omv-post-card .omv-post-title a::after { content: ""; position: absolute; inset: 0; }
 .omv-post-card .omv-post-content :is(a, code, pre), .omv-post-card .omv-chip { position: relative; z-index: 1; }
 .omv-post-card .omv-post-content { --omv-card-bg: var(--omv-card-icon-bg); } /* code blocks */
-.omv-post-more { margin: 16px 0 0; text-align: right; } /* M3 card action: text button at the end */
+.omv-post-more { margin: 16px 0 0; text-align: center; }
 .omv-pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding-top: 40px; border-top: 1px solid var(--omv-corporate-default); }
 .omv-pager .button { min-width: 40px; padding: 9px 16px; }
 .omv-pager-gap { padding: 0 4px; color: var(--omv-meta); }
