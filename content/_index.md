@@ -13,6 +13,7 @@ hero:
       url: "/install.html"
       icon: "mdi-console"
       class: "alt"
+  screenshot: "/wp-content/uploads/2026/12/omv8_dashboard_dark.png"
   highlights:
     - "Debian Linux"
     - "Web based administration"
