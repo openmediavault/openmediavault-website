@@ -15,20 +15,23 @@
       <ul>
         {{ range site.Menus.main }}
           {{ $entry := . }}
-          {{ $current := partial "omv-menu-current" (dict "entry" $entry "page" $page) }}
+          {{ $isCurrentPage := partial "omv-menu-current" (dict "entry" $entry "page" $page) }}
+          {{ $hasActiveChild := false }}
           {{ range .Children }}
-            {{ if partial "omv-menu-current" (dict "entry" . "page" $page) }}{{ $current = true }}{{ end }}
+            {{ if partial "omv-menu-current" (dict "entry" . "page" $page) }}{{ $hasActiveChild = true }}{{ end }}
           {{ end }}
-          <li class="{{ if .HasChildren }}has-children{{ end }}{{ if $current }} current{{ end }}">
-            <a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} target="_blank" rel="noopener"{{ end }}{{ if $current }} aria-current="page"{{ end }}>
+          {{ $isCurrentSection := or $isCurrentPage $hasActiveChild }}
+          <li class="{{ if .HasChildren }}has-children{{ end }}{{ if $isCurrentSection }} current{{ end }}{{ if and .HasChildren $hasActiveChild }} open{{ end }}">
+            <a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} target="_blank" rel="noopener"{{ end }}{{ if $isCurrentPage }} aria-current="page"{{ end }}>
               {{ .Name }}{{ if .HasChildren }}<span class="omv-chevron">{{ partial "icon.html" "mdi-chevron-down" }}</span>{{ end }}
             </a>
             {{ if .HasChildren }}
-              <button type="button" class="omv-sub-toggle" aria-expanded="false" aria-label="{{ .Name }}">{{ partial "icon.html" "mdi-chevron-down" }}</button>
+              <button type="button" class="omv-sub-toggle" aria-expanded="{{ if $hasActiveChild }}true{{ else }}false{{ end }}" aria-label="{{ .Name }}">{{ partial "icon.html" "mdi-chevron-down" }}</button>
               <ul>
                 {{ range .Children }}
-                  <li{{ if partial "omv-menu-current" (dict "entry" . "page" $page) }} class="current"{{ end }}>
-                    <a href="{{ .URL }}">{{ .Name }}</a>
+                  {{ $childCurrent := partial "omv-menu-current" (dict "entry" . "page" $page) }}
+                  <li{{ if $childCurrent }} class="current"{{ end }}>
+                    <a href="{{ .URL }}"{{ if $childCurrent }} aria-current="page"{{ end }}>{{ .Name }}</a>
                   </li>
                 {{ end }}
               </ul>

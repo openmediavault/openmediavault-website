@@ -5,7 +5,7 @@
   <p class="omv-release-label">{{ .Get "label" }}</p>
   <h3 class="omv-card-title">openmediavault {{ $version }}</h3>
   <p class="omv-release-meta">{{ .Get "debian" }} &middot; amd64</p>
-  {{ partial "omv-button.html" (dict "label" "Download" "href" $url "icon" "mdi-download" "class" (.Get "class") "rel" "noopener") }}
+  {{ partial "omv-button.html" (dict "label" "Download" "href" $url "icon" "mdi-download" "class" (.Get "class") "target" "_blank" "rel" "noopener") }}
   <p class="omv-release-sha">SHA256</p>
   <div class="highlight-wrapper">{{ transform.Highlight (strings.TrimSpace .Inner) "text" }}</div>
 </div>

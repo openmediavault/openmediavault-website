@@ -8,4 +8,6 @@ showWordCount: false
 showPagination: false
 ---
 
-In addition to the [plugins](/plugins.html), the system can also be enhanced via containerized/dockerized applications. You can find the app catalog [here](https://github.com/openmediavault/openmediavault-k8s-recipes). To make use of the apps, you need to install the *openmediavault-k8s* Kubernetes plugin.
+In addition to [plugins](/plugins.html), openmediavault can be enhanced with containerized applications.
+
+To use these apps, install the **openmediavault-k8s** Kubernetes plugin. You can browse the available applications in the [openmediavault app catalog](https://github.com/openmediavault/openmediavault-k8s-recipes).

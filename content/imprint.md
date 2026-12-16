@@ -22,7 +22,7 @@ Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten d
 
 ## Quellenangaben für die verwendeten Bilder und Grafiken:
 
-Siehe [hier](credits.html).
+Siehe [hier](/credits.html).
 
 ## Haftungsausschluss:
 
@@ -38,6 +38,6 @@ Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wi
 
 Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.
 
-*Quellenangaben: [Disclaimer](http://www.e-recht24.de/muster-disclaimer.htm) von eRecht24, dem Portal zum Internetrecht von Rechtsanwalt Sören Siebert, [eRecht24 Datenschutzerklärung Google Adsense](http://www.e-recht24.de/artikel/datenschutz/6635-datenschutz-rechtliche-risiken-bei-der-nutzung-von-google-analytics-und-googleadsense.html)*
+*Quellenangaben: [Disclaimer](https://www.e-recht24.de/muster-disclaimer.htm) von eRecht24, dem Portal zum Internetrecht von Rechtsanwalt Sören Siebert, [eRecht24 Datenschutzerklärung Google Adsense](https://www.e-recht24.de/artikel/datenschutz/6635-datenschutz-rechtliche-risiken-bei-der-nutzung-von-google-analytics-und-googleadsense.html)*
 
 Dieses Impressum gilt für alle mit dem openmediavault Projekt verbundenen Webseiten.
