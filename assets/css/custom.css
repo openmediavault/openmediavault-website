@@ -504,6 +504,7 @@ body .article-content > :last-child { margin-bottom: 0; }
 .omv-card-icon { display: inline-flex; flex: none; color: var(--omv-text); }
 .omv-card-icon svg { width: 28px; height: 28px; }
 .omv-card .omv-card-title { margin: 0; font: var(--omv-font-subsection-title); color: var(--omv-text); }
+.omv-card .omv-card-body > :first-child { margin-top: 0; }
 .omv-card .omv-card-body > :last-child { margin-bottom: 0; }
 .omv-card-body p { margin: 0 0 1em; }
 .omv-card .omv-card-body ul { margin: 0 0 1em; padding-left: 1.25em; list-style: disc; }
