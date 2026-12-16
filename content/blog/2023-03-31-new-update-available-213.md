@@ -5,7 +5,7 @@ slug: "new-update-available-213"
 categories: ["News"]
 ---
 
-### openmediavault 6.3.7
+## openmediavault 6.3.7
 
 - Update locale files.
 - Improve `omv-env list` command. The directories `/etc/cron.*` will be parsed for environment variables as well now.

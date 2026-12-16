@@ -5,7 +5,7 @@ slug: "new-update-available-270"
 categories: ["News"]
 ---
 
-### openmediavault 8.1.0
+## openmediavault 8.1.0
 
 - Update i18n files.
 - Enhance CPU frequency monitoring. Please update your configuration in the `System | Power Management | Settings` page.

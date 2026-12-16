@@ -5,6 +5,6 @@ slug: "new-update-available-170"
 categories: ["News"]
 ---
 
-### openmediavault 5.6.12
+## openmediavault 5.6.12
 
 - Issue #1054: The SMART device datatable is empty.

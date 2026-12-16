@@ -5,11 +5,11 @@ slug: "new-updates-available-107"
 categories: ["News"]
 ---
 
-### openmediavault 5.6.24
+## openmediavault 5.6.24
 
 - Notify users that an upgrade to OMV6 is not possible on side-by-side installations with a desktop environment.
 
-### openmediavault 6.0.9
+## openmediavault 6.0.9
 
 ## WARNING … Starting with [6.0.8](/blog/2022/01/new-update-available-180/), a side-by-side installation with graphical environments will be prevented technically.
 

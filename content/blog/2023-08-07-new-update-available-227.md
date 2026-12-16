@@ -5,6 +5,6 @@ slug: "new-update-available-227"
 categories: ["News"]
 ---
 
-### openmediavault 6.5.6
+## openmediavault 6.5.6
 
 - Fix public key error in APT.

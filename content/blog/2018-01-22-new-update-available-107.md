@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault-netatalk 3.2.11
+## openmediavault-netatalk 3.2.11
 
 - Fix bug in the group privileges share configuration.

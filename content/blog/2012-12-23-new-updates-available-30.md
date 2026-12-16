@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.8
+## openmediavault 0.4.8
 
 - Mantis 0000671: Provide a built-in automatic pruning mechanism for the CIFS/SMB recycle bin.
 - Mantis 0000672: Simplify the process to prepare a new disk for RAID.
 
-### openmediavault-lvm2 0.4.1
+## openmediavault-lvm2 0.4.1
 
 - Improve code.
 - Update locales.

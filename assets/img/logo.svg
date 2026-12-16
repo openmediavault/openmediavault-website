@@ -20,7 +20,7 @@
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title
-     id="title4144">OpenMediaVault logo</title>
+     id="title4144">openmediavault logo</title>
   <defs
      id="defs4580" />
   <sodipodi:namedview
@@ -56,7 +56,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title>OpenMediaVault logo</dc:title>
+        <dc:title>openmediavault logo</dc:title>
         <dc:creator>
           <cc:Agent>
             <dc:title>Volker Theile</dc:title>
@@ -161,7 +161,6 @@
         </g>
       </g>
       <g
-         aria-label="openmediavault"
          id="text4052"
          style="font-size:33.75px;font-family:'TeX Gyre Adventor';-inkscape-font-specification:'TeX Gyre Adventor';fill:#ffffff;stroke-width:1.875">
         <path
@@ -208,7 +207,6 @@
            id="path1263" />
       </g>
       <g
-         aria-label="DATA | SOVEREIGNTY | MADE | EASY"
          id="text7165"
          style="font-size:12.5px;font-family:'TeX Gyre Adventor';-inkscape-font-specification:'TeX Gyre Adventor';fill:#ffffff;stroke-width:1.875">
         <path

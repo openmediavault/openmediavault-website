@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.2
+## openmediavault 2.2
 
 - Mantis 0001471: Updating smartmontools db fails due to address redirection.

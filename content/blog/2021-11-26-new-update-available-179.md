@@ -5,7 +5,7 @@ slug: "new-update-available-179"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.4-3
+## openmediavault 6.0.4-3
 
 - Various improvements.
 - Fix lock file issue in SMB recycle dir script.

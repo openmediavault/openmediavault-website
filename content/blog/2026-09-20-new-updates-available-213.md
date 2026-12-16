@@ -13,16 +13,16 @@ categories: ["News"]
 - Issue #2271: Fix monit config for rrdcached. Use systemctl restart instead of start.
 - Issue #2272: Add SMART support for QNAP TR-002 (individual mode).
 
-### openmediavault-2fa-emailotp 8.0.1
+## openmediavault-2fa-emailotp 8.0.1
 
 - Update i18n files.
 - Fix bug when trying to disable 2FA for an account.
 
-### openmediavault-2fa-totp 8.0.2
+## openmediavault-2fa-totp 8.0.2
 
 - Update i18n files.
 - Fix bug when trying to disable 2FA for an account.
 
-### openmediavault-md 8.1.6
+## openmediavault-md 8.1.6
 
 - Treat `active` state of RAID devices as healthy in dashboard widget.

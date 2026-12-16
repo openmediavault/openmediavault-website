@@ -5,6 +5,6 @@ slug: "new-update-available-124"
 categories: ["News"]
 ---
 
-### openmediavault 4.1.25
+## openmediavault 4.1.25
 
 - Issue #452: SharedFolders do not mount on ZFS File system.

@@ -5,7 +5,7 @@ slug: "new-update-available-191"
 categories: ["News"]
 ---
 
-### openmediavault-photoprism 6.0.2
+## openmediavault-photoprism 6.0.2
 
 - Add ‘Public’ and ‘Filesize limit’ options.
 

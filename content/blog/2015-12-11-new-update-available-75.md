@@ -7,6 +7,6 @@ categories: ["Common"]
 
 The following changes were made:
 
-### openmediavault 2.1.20
+## openmediavault 2.1.20
 
 - Mantis 0001421: TRIM (‘discard’) is not enabled for SSDs. Thanks to Ian Grant for the patch.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.1.1
+## openmediavault 2.1.1
 
 - Update locales.
 - Fix some minor issues in the WebGUI.

@@ -5,7 +5,7 @@ slug: "new-update-available-120"
 categories: ["News"]
 ---
 
-### openmediavault 4.1.20
+## openmediavault 4.1.20
 
 - Update locales.
 - Announce SMB/CIFS shares via WSD, so they are listed in Windows 10.

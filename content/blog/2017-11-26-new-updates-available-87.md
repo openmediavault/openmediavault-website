@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.93
+## openmediavault 3.0.93
 
 - Various improvements.
 - Fix issue when clicking very fast in the left navigation tree.
 
-### openmediavault 3.0.92
+## openmediavault 3.0.92
 
 - Fix issue in omv-firstaid ‘Check RRD database’ when performance statistics
   are disabled.

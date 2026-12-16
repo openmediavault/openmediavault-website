@@ -5,7 +5,7 @@ slug: "new-update-available-168"
 categories: ["News"]
 ---
 
-### openmediavault 5.6.8
+## openmediavault 5.6.8
 
 - Update locales.
 - Fix hostname configuration.

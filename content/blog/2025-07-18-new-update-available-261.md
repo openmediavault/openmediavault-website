@@ -5,7 +5,7 @@ slug: "new-update-available-261"
 categories: ["News"]
 ---
 
-### openmediavault 7.7.12
+## openmediavault 7.7.12
 
 - Update locale files.
 - Several UI improvements.

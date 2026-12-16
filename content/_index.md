@@ -12,7 +12,7 @@ hero:
     - name: "Install"
       url: "/install.html"
       icon: "mdi-console"
-      class: "alt"
+      class: "secondary"
   screenshot: "/wp-content/uploads/2026/12/omv8_dashboard_dark.png"
   highlights:
     - "Debian Linux"
@@ -51,6 +51,6 @@ latestNews:
 {{< /card >}}
 {{< /cards >}}
 
-{{< button href="/features.html" class="text" center="true" >}}More{{< /button >}}
+{{< button href="/features.html" class="text" center="true" >}}All features{{< /button >}}
 
 </section>

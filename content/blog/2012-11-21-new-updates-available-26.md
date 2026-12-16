@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.3.6
+## openmediavault 0.3.6
 
 - Mantis 0000651: Rsync job recursive parameter not working correctly.
 - Mantis 0000652: Rsync job that is disabled can’t be run although it looks as if it can.
 
-### openmediavault 0.4.5
+## openmediavault 0.4.5
 
 - Update locales.
 - Mantis 0000651: Rsync job recursive parameter not working correctly.

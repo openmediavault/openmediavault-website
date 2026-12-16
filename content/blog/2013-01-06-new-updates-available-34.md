@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault (0.4.12)
+## openmediavault (0.4.12)
 
 - Add Galician WebGUI language support.
 - Update locales.
@@ -16,13 +16,31 @@ The following changes has been done:
 - Send emails from user root to the primary email recipient.
 - Add generic support to get S.M.A.R.T. attributes from USB devices.
 
-**openmediavault-clamav (0.4.3)**
- **openmediavault-forkeddaapd (0.4.1)**
- **openmediavault-iscsitarget (0.4.2)**
- **openmediavault-ldap (0.4.1)**
- **openmediavault-lvm2 (0.4.2)**
- **openmediavault-netatalk (0.4.1)**
- **openmediavault-route (0.4.1)**
+## openmediavault-clamav (0.4.3)
+
+- Update locales.
+
+## openmediavault-forkeddaapd (0.4.1)
+
+- Update locales.
+
+## openmediavault-iscsitarget (0.4.2)
+
+- Update locales.
+
+## openmediavault-ldap (0.4.1)
+
+- Update locales.
+
+## openmediavault-lvm2 (0.4.2)
+
+- Update locales.
+
+## openmediavault-netatalk (0.4.1)
+
+- Update locales.
+
+## openmediavault-route (0.4.1)
 
 - Update locales.
 

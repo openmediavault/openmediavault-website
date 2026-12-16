@@ -5,7 +5,7 @@ slug: "new-update-available-214"
 categories: ["News"]
 ---
 
-### openmediavault 6.3.9
+## openmediavault 6.3.9
 
 - Add the environment variable `OMV_BTRFS_SCRUB_PERIOD`. The supported values are `weekly` and `monthly`. Defaults to `monthly`.
 - Relocate the Cron Btrfs scrubbing script into a separate CLI tool named `omv-btrfs-scrub`. If you need to run the scrub jobs at a certain date, you may disable the build-in cron jobs via the environment variable `OMV_BTRFS_SCRUB_ENABLED`. Finally, create your custom scheduled tasks via the UI by typing `omv-btrfs-scrub` in the `Command` form field.

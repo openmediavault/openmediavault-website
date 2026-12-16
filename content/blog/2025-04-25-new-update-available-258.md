@@ -5,7 +5,7 @@ slug: "new-update-available-258"
 categories: ["News"]
 ---
 
-### openmediavault 7.7.5
+## openmediavault 7.7.5
 
 - Update locale files.
 - Display the date of the last scrub run on the BTRFS details page.

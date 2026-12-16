@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.14
+## openmediavault 0.4.14
 
 - Update locales.
 - Mantis 0000663: ldap plugin // gui do not show groups.

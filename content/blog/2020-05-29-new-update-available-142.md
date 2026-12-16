@@ -5,7 +5,7 @@ slug: "new-update-available-142"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.1
+## openmediavault 5.5.1
 
 - Improve bond network interface creation. Ethernet or WiFi interfaces can be used for bonding immediately after their configuration has been deleted.
 - Issue #721: Secure PHP session cookie.

@@ -5,7 +5,7 @@ slug: "new-update-available-240"
 categories: ["News"]
 ---
 
-### openmediavault 6.9.12
+## openmediavault 6.9.12
 
 - Various improvements.
 - Create the missing SSH runtime directory so that testing the SSH configuration is successful.

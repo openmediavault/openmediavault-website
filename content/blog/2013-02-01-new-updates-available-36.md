@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.17
+## openmediavault 0.4.17
 
 - Update locales.
 - Improve omv_get_ipaddr helper function.
@@ -16,7 +16,7 @@ The following changes has been done:
 - Use the comment from a rsync/cron job as email subject.
 - Setting session timeout to 0 in the ‘System | General Settings | Web Administration’ page sets the session timeout to unlimited.
 
-### openmediavault-clamav 0.4.4
+## openmediavault-clamav 0.4.4
 
 - Update locales.
 - Use the comment from a scan job as email subject.

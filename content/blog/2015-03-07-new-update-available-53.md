@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 1.14
+## openmediavault 1.14
 
 - Update locales.
 - Fix various ExtJS issues.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.2.12
+## openmediavault 2.2.12
 
 - Fix bug in RRD graph script.
 - Fix NFS daemon configuration.

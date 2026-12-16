@@ -5,7 +5,7 @@ slug: "new-updates-available-133"
 categories: ["News"]
 ---
 
-### openmediavault 6.4.0
+## openmediavault 6.4.0
 
 - Update locale files.
 - Various improvements.
@@ -16,12 +16,12 @@ categories: ["News"]
 - Improve DNS configuration. systemd-resolved is now fully responsible for network name resolution. It is operated in stub mode.
 - Add snapshot lifecycle management to clean up snapshots of shared folders according to given rules. The tool `omv-sfsnapadm` is called hourly by a cron job to do the cleanup. The settings can be found at `Storage | Shared Folders | All Snapshots` in the UI. This feature is disabled by default.
 
-### openmediavault-clamav 6.0.4
+## openmediavault-clamav 6.0.4
 
 - Update locale files.
 - Immediately run scheduled task when pressing the `Play` button.
 
-### openmediavault-usbbackup 6.0.3
+## openmediavault-usbbackup 6.0.3
 
 - Update locale files.
 - Immediately run scheduled task when pressing the `Play` button.

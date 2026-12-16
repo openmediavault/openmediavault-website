@@ -4,7 +4,7 @@
       <div class="omv-footer-inner">
         {{ range . }}
           <section>
-            <h4>{{ .Name }}</h4>
+            <h2>{{ .Name }}</h2>
             <ul>
               {{ range .Children }}
                 <li>
@@ -20,6 +20,11 @@
       </div>
     </div>
   {{ end }}
+  <div class="omv-footer-bottom">
+    <div class="omv-footer-bottom-inner">
+      <span>&copy; 2009&ndash;{{ now.Format "2006" }} Volker Theile &middot; openmediavault is licensed under <a href="/licensing.html">GPLv3</a></span>
+    </div>
+  </div>
   {{ if templates.Exists "partials/extend-footer.html" }}
     {{ partialCached "extend-footer.html" . }}
   {{ end }}

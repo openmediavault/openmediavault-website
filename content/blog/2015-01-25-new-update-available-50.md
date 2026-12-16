@@ -7,7 +7,7 @@ categories: ["Misc"]
 
 The following changes were made:
 
-### openmediavault 1.11
+## openmediavault 1.11
 
 - Update locales.
 - Sort tabs in ‘Diagnostics | System Information | Status | Disk usage’.

@@ -1,6 +1,6 @@
 # openmediavault.org
 
-Source of <https://www.openmediavault.org>, built with [Hugo](https://gohugo.io/) v0.170.1 and the [Blowfish](https://blowfish.page/) theme.
+Source of <https://www.openmediavault.org>, built with [Hugo](https://gohugo.io/) v0.169.0 and the [Blowfish](https://blowfish.page/) theme.
 
 ## Local development
 
@@ -43,11 +43,15 @@ The URL is `/blog/<year>/<month>/<slug>/`.
 
 Static pages live in `content/*.md` and set their URL explicitly (`url: "/about.html"`), so the old `.html` links keep working.
 
+## Headings
+
+The page or post title (`title` in the front matter) is rendered as the one and only `<h1>`. Headings in the Markdown start at `##` and never skip a level (`##`, then `###`, ...), in pages and in news posts alike. Do not use `#` in the content: it would create a second `<h1>`, which hurts the outline for screen readers and search engines. The sizes are set in the "Typography" block of `assets/css/custom.css`.
+
 ## Content elements
 
 - Code: fenced blocks with a language (`bash`, `console`, `yaml`, ...). A copy button is added automatically.
 - Alerts: `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]`, `> [!CAUTION]`.
-- Buttons: `{{< button href="/download.html" icon="mdi-download" >}}Download{{< /button >}}`. Material 3 types: filled (default, for main actions) and `text` (for secondary actions, filled only as a hover state layer). Other variants (`class`): `on-dark` (white, for colored backgrounds), `alt`; `center="true"` centers the button. All buttons (shortcode, hero, pager, ...) are rendered by `layouts/partials/omv-button.html`; the look is defined only in the "Buttons" block of `assets/css/custom.css` (`--btn-*` tokens, also for dark mode).
+- Buttons: `{{< button href="/download.html" icon="mdi-download" >}}Download{{< /button >}}`. Material 3 types: filled (default, for main actions), `secondary` (neutral filled, e.g. for secondary actions or old releases) and `text` (for links in cards/pager). `center="true"` centers the button. All buttons (shortcode, hero, pager, ...) are rendered by `layouts/partials/omv-button.html`; the look is defined only in the "Buttons" block of `assets/css/custom.css` (`--btn-*` tokens, also for dark mode).
 - Cards: wrap unordered lists (or any Markdown) in cards, optionally with title and icon. `cols="2"` places them in a two-column grid.
 
   ```text
@@ -61,6 +65,7 @@ Static pages live in `content/*.md` and set their URL explicitly (`url: "/about.
   {{< /cards >}}
   ```
 
+- ISO release card (download page): `{{< release label="Stable" version="8.3.1" debian="Debian 13 (Trixie)" >}}SHA256{{< /release >}}`, placed inside `{{< cards cols="2" >}}`. The download URL is built from `version`, the SHA256 is the content and gets a copy button. `class="secondary"` makes the download button a secondary neutral one. For a new release only `version` and the checksum in `content/download.md` change.
 - YouTube: `{{< youtubeLite id="VIDEOID" >}}`
 - All of these are shown on `/styleguide/` (not linked, not indexed).
 

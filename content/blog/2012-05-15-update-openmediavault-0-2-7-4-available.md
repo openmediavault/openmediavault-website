@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.2.7.4
+## openmediavault 0.2.7.4
 
 - Mantis 0000459: Service FTP shares have wrong access privileges in proftpd.conf
 

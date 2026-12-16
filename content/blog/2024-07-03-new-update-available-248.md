@@ -5,7 +5,7 @@ slug: "new-update-available-248"
 categories: ["News"]
 ---
 
-### openmediavault 7.3.1
+## openmediavault 7.3.1
 
 - Update locale files.
 - Fix the error of automatic reloading of several dashboard widgets, e.g. the system time widget.

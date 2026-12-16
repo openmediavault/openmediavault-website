@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.87
+## openmediavault 3.0.87
 
 - Update locales.
 - Fix bug in \OMV\System::getNextDevice().

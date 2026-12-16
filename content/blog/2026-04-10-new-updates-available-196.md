@@ -5,10 +5,10 @@ slug: "new-updates-available-196"
 categories: ["News"]
 ---
 
-### openmediavault 8.2.3
+## openmediavault 8.2.3
 
 - Issue #2160: Reduce the number of SMART alerts caused by offline uncorrectable sectors.
 
-### openmediavault-filebrowser 8.0.2
+## openmediavault-filebrowser 8.0.2
 
 - Issue #2168: Set correct database path.

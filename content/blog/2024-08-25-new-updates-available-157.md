@@ -5,7 +5,7 @@ slug: "new-updates-available-157"
 categories: ["News"]
 ---
 
-### openmediavault 7.4.6
+## openmediavault 7.4.6
 
 - Update locale files.
 - Add UDEV rule to fix the duplicate serial number issue for Congdi 2.5-Inch USB 3.1 Type-C hard drive enclosures.
@@ -16,6 +16,6 @@ categories: ["News"]
 - Improve file system quota Salt state.
 - Issue #1813: Return the configured mount point for each file system in the `FileSystemMgmt::enumerateMountedFilesystems` RPC instead of the dynamically determined one.
 
-### openmediavault-nut 7.0.4
+## openmediavault-nut 7.0.4
 
 - Improve log file parsing.

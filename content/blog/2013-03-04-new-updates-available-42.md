@@ -7,23 +7,23 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.25
+## openmediavault 0.4.25
 
 - Update locales.
 - Fix FTP shared folder issue.
 - Mantis 0000731: Relocate monit.state file.
 - Mantis 0000733: Display more informations in welcome message.
 
-### openmediavault-clamav 0.4.6
+## openmediavault-clamav 0.4.6
 
 - Mantis 0000732: Logrotate has duplicate entry for /var/log/clamav/clamav.log.
 
-### openmediavault-netatalk 0.4.6
+## openmediavault-netatalk 0.4.6
 
 - Update locales.
 - Improve user access configuration. Thanks to Edmar Dominicci and James Baker for their help to fix this issue.
 
-### openmediavault-usbbackup 0.4.5
+## openmediavault-usbbackup 0.4.5
 
 - Update locales.
 

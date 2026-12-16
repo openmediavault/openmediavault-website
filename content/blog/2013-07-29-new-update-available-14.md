@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.36
+## openmediavault 0.4.36
 
 - Mantis 0000795: LDAP User error.
 

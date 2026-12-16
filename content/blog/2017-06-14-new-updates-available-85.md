@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.80
+## openmediavault 3.0.80
 
 - Update locales.
 - Fix bug in shutdown page.
 - Improve PHP class \OMV\System\SystemCtl.
 
-### openmediavault-lvm2 3.2.2
+## openmediavault-lvm2 3.2.2
 
 - Mantis 0001761: Can not create a lv.

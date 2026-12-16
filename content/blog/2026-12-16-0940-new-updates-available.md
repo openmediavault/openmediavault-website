@@ -5,7 +5,7 @@ slug: "new-updates-available-92b50a4c"
 categories: ["News"]
 ---
 
-**openmediavault 8.9.1**
+## openmediavault 8.9.1
 
 - Update i18n files.
 - Fix the on-screen keyboard opening every time the sidebar menu is opened on mobile devices.
@@ -13,7 +13,7 @@ categories: ["News"]
 - Issue #2365: Improve the contrast between the page background and the cards in the dark theme of the Workbench.
 - Issue #2366: Fix dashboard widgets being split across columns in Safari.
 
-**openmediavault-onedrive 8.0.5**
+## openmediavault-onedrive 8.0.5
 
 - Stop the correct service when the package is removed.
 - Stop the service before the ownership of its data is changed.

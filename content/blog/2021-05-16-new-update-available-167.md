@@ -5,7 +5,7 @@ slug: "new-update-available-167"
 categories: ["News"]
 ---
 
-### openmediavault 5.6.7
+## openmediavault 5.6.7
 
 - Update locales.
 - Set correct dependency order of the sub-modules apt and cronapt. Because of that bug it might happen that security packages are not auto-installed via cronapt on some systems.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault-usbbackup 0.4.4
+## openmediavault-usbbackup 0.4.4
 
 - Unmount USB device after synchronisation has been finished.
 - Mantis 0000726: Support multiple “Shared folders” to the same “Volume”.

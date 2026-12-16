@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.13
+## openmediavault 0.4.13
 
 - Update locales.
 - Various code improvements.

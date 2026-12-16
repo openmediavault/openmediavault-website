@@ -5,7 +5,7 @@ slug: "new-updates-available-147"
 categories: ["News"]
 ---
 
-### openmediavault 7.0.2
+## openmediavault 7.0.2
 
 - Fix problem when deploying file system quota.
 - Issue #1725: Add search field to shared folder page.

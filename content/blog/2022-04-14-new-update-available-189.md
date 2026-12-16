@@ -5,7 +5,7 @@ slug: "new-update-available-189"
 categories: ["News"]
 ---
 
-### openmediavault-onedrive 6.0.1
+## openmediavault-onedrive 6.0.1
 
 - Add options to configure the behaviour of the replication.
 

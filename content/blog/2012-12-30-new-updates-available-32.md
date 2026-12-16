@@ -7,8 +7,11 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault 0.3.9**
- **openmediavault 0.4.10**
+## openmediavault 0.3.9
+
+- Mantis 0000681: Public shares in SMB/CIFS do not work.
+
+## openmediavault 0.4.10
 
 - Mantis 0000681: Public shares in SMB/CIFS do not work.
 

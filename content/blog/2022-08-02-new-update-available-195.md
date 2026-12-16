@@ -5,7 +5,7 @@ slug: "new-update-available-195"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.33
+## openmediavault 6.0.33
 
 - Update locale files.
 - Fix bug in rsync.secrets file with multiple users.

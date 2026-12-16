@@ -5,7 +5,7 @@ slug: "new-update-available-173"
 categories: ["News"]
 ---
 
-### openmediavault 5.6.15
+## openmediavault 5.6.15
 
 - Set correct time zone in proftpd.
 - Skip missing file systems when applying quotas.

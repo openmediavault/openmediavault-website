@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.1.21
+## openmediavault 2.1.21
 
 - Fixing bug in omv-initsystem.
 - Fixing various bugs.

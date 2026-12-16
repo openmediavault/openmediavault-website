@@ -5,7 +5,7 @@ slug: "new-update-available-212"
 categories: ["News"]
 ---
 
-### openmediavault 6.3.6
+## openmediavault 6.3.6
 
 - Improve the scheduled Btrfs cron tasks by skipping the subvolumes of a file system, which prevents the file system from being processed multiple times.
 - Perform automatic scrubbing of all Btrfs file systems monthly instead weekly.

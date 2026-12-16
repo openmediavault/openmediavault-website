@@ -5,6 +5,6 @@ slug: "new-update-available-241"
 categories: ["News"]
 ---
 
-### openmediavault 6.9.13
+## openmediavault 6.9.13
 
 - Issue #1699: Fix problem with configuring WiFi network interfaces in omv-firstaid.

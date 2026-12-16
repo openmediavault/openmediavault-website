@@ -5,7 +5,7 @@ slug: "new-update-available-180"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.8
+## openmediavault 6.0.8
 
 ## WARNING … This update will break side-by-side installations with graphical desktops.
 

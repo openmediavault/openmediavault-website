@@ -5,11 +5,11 @@ slug: "new-updates-available-106"
 categories: ["News"]
 ---
 
-### openmediavault 5.6.23
+## openmediavault 5.6.23
 
 - omv-release-upgrade will take care that the /usr merge has been applied to the system.
 
-### openmediavault 6.0.7
+## openmediavault 6.0.7
 
 - Update locale files.
 - Prevent the deactivation of SMART monitoring for devices that are connected to a scheduled job.

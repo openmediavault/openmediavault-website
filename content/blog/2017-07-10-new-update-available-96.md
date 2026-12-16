@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.83
+## openmediavault 3.0.83
 
 - Update locales.
 - Improve error dialog with long messages.

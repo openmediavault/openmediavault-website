@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.30
+## openmediavault 0.4.30
 
 - Mantis 0000771: Samba recycle bin pruning script produces errors/warnings.
 

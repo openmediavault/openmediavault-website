@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.5.35
+## openmediavault 0.5.35
 
 - Update locales.
 - Improve SMB recycle dir cron-script.

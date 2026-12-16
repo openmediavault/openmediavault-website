@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.3.0.14
+## openmediavault 0.3.0.14
 
 - Update locales.
 - Mantis 0000387: Cannot delete NFS-Share. Please delete all existing NFS shares and recreate them, it is not possible to recover them automatically.

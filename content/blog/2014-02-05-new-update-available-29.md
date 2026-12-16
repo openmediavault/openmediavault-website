@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.5.34
+## openmediavault 0.5.34
 
 - Update locales.
 - Fix remote grid sorting issue.

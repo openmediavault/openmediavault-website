@@ -5,7 +5,7 @@ slug: "new-updates-available-168"
 categories: ["News"]
 ---
 
-### openmediavault 7.7.0
+## openmediavault 7.7.0
 
 - Update locale files.
 - Several UI improvements.
@@ -13,14 +13,14 @@ categories: ["News"]
 - Issue #1912: Fix pinning of backports repository.
 - Issue #1918: Improve processing of tokenized strings.
 
-### openmediavault-apt 7.0.2
+## openmediavault-apt 7.0.2
 
 - Issue #1912: Fix Bookworm backports example.
 
-### openmediavault-k8s 7.4.4
+## openmediavault-k8s 7.4.4
 
 - Update the recipe ingredients.
 
-### openmediavault-usbbackup 7.1.2
+## openmediavault-usbbackup 7.1.2
 
 - Update locale files.

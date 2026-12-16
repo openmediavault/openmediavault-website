@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.5.25
+## openmediavault 0.5.25
 
 - Update locales.
 - Various code improvements.
@@ -17,7 +17,7 @@ The following changes were made:
 - Mantis 0000915: Error In Raid Management page.
 - Mantis 0000919: Plugin list only shows 25 plugins.
 
-### openmediavault-owncloud 0.5.3
+## openmediavault-owncloud 0.5.3
 
 - Update locales.
 - Mantis 0000911: OwnCloud can’t be installed.

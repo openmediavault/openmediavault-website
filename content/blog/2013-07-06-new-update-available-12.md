@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.33
+## openmediavault 0.4.33
 
 - Various improvements and bugfixes.
 - Disable ‘Action done’ messages send by Monit.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.90
+## openmediavault 3.0.90
 
 - Various improvements.
 - Mantis 0001824: File System tab page 2 not accessible.

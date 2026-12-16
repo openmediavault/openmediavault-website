@@ -5,7 +5,7 @@ slug: "new-update-available-216"
 categories: ["News"]
 ---
 
-### openmediavault 6.3.11
+## openmediavault 6.3.11
 
 - Update locale files.
 - Upgrade Salt to version 3005.1.

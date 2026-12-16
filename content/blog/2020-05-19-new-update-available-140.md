@@ -5,7 +5,7 @@ slug: "new-update-available-140"
 categories: ["News"]
 ---
 
-### openmediavault 5.4.7
+## openmediavault 5.4.7
 
 - Update locales.
 - Various improvements.

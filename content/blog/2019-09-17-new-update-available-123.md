@@ -5,7 +5,7 @@ slug: "new-update-available-123"
 categories: ["News"]
 ---
 
-### openmediavault 4.1.24
+## openmediavault 4.1.24
 
 - Fix bug in uploading Debian packages via UI.
 - Issue #417: Exit omv-firstaid and show an error when no network interfaces are detected.

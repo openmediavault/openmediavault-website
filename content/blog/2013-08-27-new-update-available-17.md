@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.5.3
+## openmediavault 0.5.3
 
 - Fix bug in network interface panel.
 

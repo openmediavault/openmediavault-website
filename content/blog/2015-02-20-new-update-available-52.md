@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 1.13
+## openmediavault 1.13
 
 - Update locales.
 - Various improvements is the WebGUI.

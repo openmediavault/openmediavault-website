@@ -5,7 +5,7 @@ slug: "new-updates-available-76905362"
 categories: ["News"]
 ---
 
-### openmediavault 8.8.0
+## openmediavault 8.8.0
 
 - Update i18n files.
 - Methods without an `allowlist` can no longer be called via the `download` entrypoint, not even by administrators.
@@ -22,12 +22,12 @@ categories: ["News"]
 - Do not follow symlinks out of the shared folder when setting the owner or ACL of a file in a shared folder. Thanks to Hasnain Naeem and Ryan Henry (University of Calgary) for reporting this issue.
 - Disable the SMTP VRFY command in Postfix. Use the environment variable `OMV_POSTFIX_MAIN_DISABLE_VRFY_COMMAND` to customize this.
 
-### openmediavault-clamav 8.0.4
+## openmediavault-clamav 8.0.4
 
 - Update i18n files.
 - Fix regular expression patterns.
 
-### openmediavault-md 8.1.8
+## openmediavault-md 8.1.8
 
 - Update i18n files.
 - Quote the arguments of the RAID management commands. Thanks to Nader Eloshaiker for submitting a patch.

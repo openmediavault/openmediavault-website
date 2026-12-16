@@ -5,6 +5,6 @@ slug: "new-update-available-148"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.8
+## openmediavault 5.5.8
 
 - Issue #782: Make attribute ‘slaves’ optional in datamodel ‘conf.system.network.interface’.

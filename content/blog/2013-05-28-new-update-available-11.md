@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.31
+## openmediavault 0.4.31
 
 - Update locales.
 - Mantis 0000772: The Samba recycle bin pruning script is still missing (old) empty directories.

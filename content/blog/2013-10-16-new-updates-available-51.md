@@ -7,15 +7,19 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.5.14
+## openmediavault 0.5.14
 
 - Update locales.
 - Increase PHP post_max_size option to 25MiB.
 - Improve OMV.grid.Panel class.
 - Mantis 0000868: Unable to display users list when using Winbind backend.
 
-**openmediavault-iscsitarget 0.5.3**
- **openmediavault-netatalk 0.5.4**
+## openmediavault-iscsitarget 0.5.3
+
+- Update locales.
+- Various improvements and bugfixes.
+
+## openmediavault-netatalk 0.5.4
 
 - Update locales.
 - Various improvements and bugfixes.

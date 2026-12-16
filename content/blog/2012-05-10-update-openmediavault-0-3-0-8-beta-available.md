@@ -5,7 +5,7 @@ slug: "update-openmediavault-0-3-0-8-beta-available"
 categories: ["News"]
 ---
 
-### openmediavault 0.3.0.8
+## openmediavault 0.3.0.8
 
 - Fix broken user WebGUI.
 - Do not use PHP_FCGI_CHILDREN. As a result this reduces the number of PHP processes.

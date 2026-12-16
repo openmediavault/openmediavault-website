@@ -20,11 +20,11 @@ GERMANY
 
 Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit ausdrücklich widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-Mails, vor.
 
-# Quellenangaben für die verwendeten Bilder und Grafiken:
+## Quellenangaben für die verwendeten Bilder und Grafiken:
 
 Siehe [hier](credits.html).
 
-# Haftungsausschluss:
+## Haftungsausschluss:
 
 ### Haftung für Inhalte
 

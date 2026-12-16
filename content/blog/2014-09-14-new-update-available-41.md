@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.5.58
+## openmediavault 0.5.58
 
 - Improve upgrade script. The nut, ldap and iscsitarget plugins must be deinstalled before upgrade, otherwise the installation fails.
 - Improve upgrade script. Fix issue when upgrading from squeeze-lts.

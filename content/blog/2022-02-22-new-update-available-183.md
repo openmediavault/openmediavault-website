@@ -5,7 +5,7 @@ slug: "new-update-available-183"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.14
+## openmediavault 6.0.14
 
 - Update locale files.
 - Fix a regression in the shared folder ACL page regarding to setting privileges.

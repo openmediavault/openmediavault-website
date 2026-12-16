@@ -5,12 +5,12 @@ slug: "new-updates-available-109"
 categories: ["News"]
 ---
 
-### openmediavault 5.6.25
+## openmediavault 5.6.25
 
 - Fix issue in SMB recycle cron job.
 - Fix bugs in omv-release-upgrade.
 
-### openmediavault 6.0.11
+## openmediavault 6.0.11
 
 - Various improvements.
 - Fix issue in SMB recycle cron job.

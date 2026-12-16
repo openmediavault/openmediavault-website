@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.1.2
+## openmediavault 2.1.2
 
 - Update locales.
 - Do not allow to edit system user/group accounts via WebGUI.

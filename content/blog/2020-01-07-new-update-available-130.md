@@ -5,7 +5,7 @@ slug: "new-update-available-130"
 categories: ["News"]
 ---
 
-### openmediavault 4.1.31
+## openmediavault 4.1.31
 
 - Issue #430: Fix grid column render issue.
 - Issue #550: Fix bug in detecting BTRFS filesystems.

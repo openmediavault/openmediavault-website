@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.5.43
+## openmediavault 0.5.43
 
 - Fix issues when changing hostname.
 - Mantis 0001010: Rsync syntax doesn’t work.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 1.12
+## openmediavault 1.12
 
 - Update locales.
 - Update the smartmontools drive database once a week.

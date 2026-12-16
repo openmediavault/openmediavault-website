@@ -5,7 +5,7 @@ slug: "new-update-available-234"
 categories: ["News"]
 ---
 
-### openmediavault 6.9.2
+## openmediavault 6.9.2
 
 - Various improvements related to networking in the PHP backend.
 - Disable the caching of UI files to prevent annoying browser cache flushing.

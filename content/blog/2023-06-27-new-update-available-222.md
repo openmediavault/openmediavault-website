@@ -5,7 +5,7 @@ slug: "new-update-available-222"
 categories: ["News"]
 ---
 
-### openmediavault 6.4.6
+## openmediavault 6.4.6
 
 - Various improvements in UI.
 - Improve `omv-btrfs-dfree` to display correct free space on Windows.

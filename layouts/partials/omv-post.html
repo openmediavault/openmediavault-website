@@ -1,6 +1,14 @@
 {{- /* News post. Context: dict "page" (page) and "style" ("home" = home page, "list" = blog list, both as cards with the summary; "single" = blog entry). */ -}}
 {{- $p := .page -}}
 {{- $style := .style | default "list" -}}
+{{- $body := $p.Content -}}
+{{- if ne $style "single" -}}
+  {{- $body = $p.Summary -}}
+  {{- /* The card title is an h2, so headings of the summary move one level down (h2 -> h3, ...). */ -}}
+  {{- range slice 5 4 3 2 -}}
+    {{- $body = replaceRE (printf "<(/?)h%d([ >])" .) (printf "<${1}h%d${2}" (add . 1)) $body -}}
+  {{- end -}}
+{{- end -}}
 <article class="omv-post omv-post-{{ $style }}{{ if ne $style "single" }} omv-post-card{{ end }}">
   {{ if eq $style "single" }}
     <h1 class="omv-post-title">{{ $p.Title | emojify }}</h1>
@@ -11,7 +19,7 @@
     <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date | time.Format "2. January 2006" }}</time>
     {{ range $p.GetTerms "categories" }}<a class="omv-chip" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
   </div>
-  <div class="omv-post-content">{{ cond (eq $style "single") $p.Content $p.Summary }}</div>
+  <div class="omv-post-content">{{ $body | safeHTML }}</div>
   {{ if eq $style "single" }}
     <footer class="omv-post-footer">
       {{ with $p.PrevInSection }}<div>{{ partial "icon.html" "mdi-chevron-left" }}<a href="{{ .RelPermalink }}" rel="prev">{{ .Title }} [{{ .Date.Format "2006-01-02" }}]</a></div>{{ end }}

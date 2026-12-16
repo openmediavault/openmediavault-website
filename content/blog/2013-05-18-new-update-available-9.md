@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault-nut 0.4.4
+## openmediavault-nut 0.4.4
 
 - Mantis 0000762: NUT configuration remote access impossible.
 

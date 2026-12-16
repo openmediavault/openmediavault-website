@@ -5,6 +5,6 @@ slug: "new-update-available-280"
 categories: ["News"]
 ---
 
-### openmediavault-filebrowser 8.0.7
+## openmediavault-filebrowser 8.0.7
 
 - Adapt the configuration to FileBrowser Quantum v2. Migrate an existing v1 database automatically.

@@ -7,7 +7,7 @@ categories: ["Common"]
 
 The following changes were made:
 
-### openmediavault 2.1.19
+## openmediavault 2.1.19
 
 - Update locales.
 - Mantis 0001413: Ordering of registered storage device backends. Thanks to Ian Grant for the patch.

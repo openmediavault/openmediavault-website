@@ -5,7 +5,7 @@ slug: "new-update-available-208"
 categories: ["News"]
 ---
 
-### openmediavault 6.1.7
+## openmediavault 6.1.7
 
 - Update locale files.
 - Fix reload loop bug on shared folder ACL page.

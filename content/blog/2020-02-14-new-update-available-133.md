@@ -5,6 +5,6 @@ slug: "new-update-available-133"
 categories: ["News"]
 ---
 
-### openmediavault 4.1.34
+## openmediavault 4.1.34
 
 - Issue #601: Error listing mount points when using BTRFS subvolumes.

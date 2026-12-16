@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.0.8
+## openmediavault 2.0.8
 
 - Update locales.
 - Fix checkbox bug in the privilege grid panels.

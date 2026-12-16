@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.1.8
+## openmediavault 2.1.8
 
 - Add OMV_NFSD_DEFAULT_EXPORT_OPTIONS environment variable.
 - Mantis 0001382: User home directory has a double / when user home directory shared folder is enabled.

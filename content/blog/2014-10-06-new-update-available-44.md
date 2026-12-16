@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 1.0.27.1
+## openmediavault 1.0.27.1
 
 - Fix bug in fstab RPC.
 - Improve filesystem handling in backend.

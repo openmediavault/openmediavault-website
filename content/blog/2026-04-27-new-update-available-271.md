@@ -5,7 +5,7 @@ slug: "new-update-available-271"
 categories: ["News"]
 ---
 
-### openmediavault 8.2.9
+## openmediavault 8.2.9
 
 - Replace Debian httpredir service.
 - Issue #2175: Fix regression in smartctl parser.

@@ -5,10 +5,10 @@ slug: "new-updates-available-172"
 categories: ["Common"]
 ---
 
-### openmediavault-clamav 7.0.3
+## openmediavault-clamav 7.0.3
 
 - Issue #1961: Fix logrotate configuration issue.
 
-### openmediavault-k8s 7.4.7
+## openmediavault-k8s 7.4.7
 
 - Add button to display the recipe README.

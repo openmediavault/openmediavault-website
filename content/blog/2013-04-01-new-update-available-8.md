@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.28
+## openmediavault 0.4.28
 
 - Update locales.
 - Fix SMB/CIFS recycle bin issue. Directories should be deleted correctly now.

@@ -5,7 +5,7 @@ slug: "new-update-available-146"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.5
+## openmediavault 5.5.5
 
 - Update locales.
 - Various improvements.

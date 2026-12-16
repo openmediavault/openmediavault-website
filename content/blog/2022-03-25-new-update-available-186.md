@@ -5,7 +5,7 @@ slug: "new-update-available-186"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.19
+## openmediavault 6.0.19
 
 - Many improvements.
 - Harden openmediavault-flush-mailq cron job to prevent postfix error messages.

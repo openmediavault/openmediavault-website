@@ -5,7 +5,7 @@ slug: "new-update-available-176"
 categories: ["News"]
 ---
 
-### openmediavault 5.6.19
+## openmediavault 5.6.19
 
 - Add ‘WWN’ column in disk and SMART devices pages. The column is hidden by default.
 - Improve SMART assessment. Take attribute 187 into account.

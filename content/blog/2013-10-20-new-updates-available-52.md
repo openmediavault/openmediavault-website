@@ -7,14 +7,18 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.5.16
+## openmediavault 0.5.16
 
 - Update locales.
 - Various improvements.
 - Mantis 0000879: System-Logs are not using monitor-space. Increase displayed numbers of rows in a paging grid to 50.
 
-**openmediavault-forkeddaapd 0.5.5**
- **openmediavault-iscsitarget 0.5.5**
+## openmediavault-forkeddaapd 0.5.5
+
+- Update locales.
+- Various improvements and bugfixes.
+
+## openmediavault-iscsitarget 0.5.5
 
 - Update locales.
 - Various improvements and bugfixes.

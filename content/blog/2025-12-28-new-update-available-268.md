@@ -5,7 +5,7 @@ slug: "new-update-available-268"
 categories: ["News"]
 ---
 
-### openmediavault 8.0.3
+## openmediavault 8.0.3
 
 - Make sure Debian package repositories are configured.
 - Fix parsing the BTRFS statistics.

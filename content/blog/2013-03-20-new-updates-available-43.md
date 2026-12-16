@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.27
+## openmediavault 0.4.27
 
 - Update locales.
 - Various cosmetic improvements in WebGUI.
 
-### openmediavault-ldap 0.4.3
+## openmediavault-ldap 0.4.3
 
 - Update locales.
 - Add option to configure port.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.3.0.21
+## openmediavault 0.3.0.21
 
 - Update locales.
 - Add ‘Total’ column in filesystem panel.
@@ -15,7 +15,7 @@ The following changes has been done:
 - Set ProFTPD option ‘PersistentPasswd’ to ‘off’ to work properly with NSS.
 - Mantis 0000540: Add possibility to set refresh timer for MasqueradeAddress in FTP service when domain is set.
 
-### openmediavault-netatalk 0.3.0.7
+## openmediavault-netatalk 0.3.0.7
 
 - Update locales.
 - Mantis 0000564: Quota setting at the shared folder.

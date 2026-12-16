@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.5.21
+## openmediavault 0.5.21
 
 - Various improvements in storage backend code. This will fix a bug in the omv-engined daemon.
 

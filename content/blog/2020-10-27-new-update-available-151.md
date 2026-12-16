@@ -5,7 +5,7 @@ slug: "new-update-available-151"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.13
+## openmediavault 5.5.13
 
 - Update locales.
 - Fixed bug in quota deployment on XFS filesystems.

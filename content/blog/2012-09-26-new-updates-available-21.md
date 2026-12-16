@@ -7,14 +7,14 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.3.0.26
+## openmediavault 0.3.0.26
 
 - Update mdadm.conf during system initialization to import existing RAID arrays.
 - Display a notification to reload the page after plugins have been updated via the update manager in the WebGUI.
 - Rename PHP session name.
 - Mantis 0000595: Revert previous changes.
 
-### openmediavault 0.4.0.1
+## openmediavault 0.4.0.1
 
 - Mantis 0000595: Revert previous changes.
 

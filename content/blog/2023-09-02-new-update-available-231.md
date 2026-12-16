@@ -5,7 +5,7 @@ slug: "new-update-available-231"
 categories: ["News"]
 ---
 
-### openmediavault 6.8.0
+## openmediavault 6.8.0
 
 - Update locale files.
 - Change default governor to `schedutil` on ARM systems. This can be customized via the `OMV_CPUFREQUTILS_GOVERNOR` environment variable.

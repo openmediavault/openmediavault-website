@@ -5,7 +5,7 @@ slug: "new-update-available-127"
 categories: ["News"]
 ---
 
-### openmediavault 4.1.28
+## openmediavault 4.1.28
 
 - Use an Unix socket for Monit HTTP interface.
 - Issue #467: Form fieldsets not showing titles in Safari browser.

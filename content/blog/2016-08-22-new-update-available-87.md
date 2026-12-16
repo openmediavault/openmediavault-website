@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.2.6
+## openmediavault 2.2.6
 
 - Mantis 0001592: Send monit CPU usage alerts after N cycles.

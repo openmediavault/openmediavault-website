@@ -7,11 +7,11 @@ categories: ["Common"]
 
 The following changes were made:
 
-### openmediavault 2.1.18
+## openmediavault 2.1.18
 
 - Mantis 0001411: Use isLink() instead of isFile().
 
-### openmediavault-shairport 2.5.1
+## openmediavault-shairport 2.5.1
 
 - Update locales.
 - Mantis 0001410: Add the possibillity to change the name the service will advertise to iTunes.

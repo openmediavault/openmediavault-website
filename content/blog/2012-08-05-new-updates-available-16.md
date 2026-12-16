@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.3.0.19
+## openmediavault 0.3.0.19
 
 - Update locales.
 - Do not display shared folder ACL dialog if the filesystem containing the shared folder does not support POSIX ACLs.

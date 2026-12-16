@@ -5,7 +5,7 @@ slug: "new-update-available-126"
 categories: ["News"]
 ---
 
-### openmediavault 4.1.27
+## openmediavault 4.1.27
 
 - Do not show MTU and WOL fields in VLAN interface dialog.
 - Fix bug when copying a SSH pub key to a remote machine.

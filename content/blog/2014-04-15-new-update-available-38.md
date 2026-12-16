@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes have been made:
 
-### openmediavault 0.5.45
+## openmediavault 0.5.45
 
 - Fix bug in the WebGUI shared folder combobox control.
 - Mantis 0001024: ACL dialog treeview does not complete.

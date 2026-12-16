@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.88
+## openmediavault 3.0.88
 
 - Various improvements.
 - Fix bug in ‘omv-mkconf issue’ command. Don’t run any hook scripts when executing ifquery.

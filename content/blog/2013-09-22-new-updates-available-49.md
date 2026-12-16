@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.4.38
+## openmediavault 0.4.38
 
 - Mantis 0000842: NFS duplicate export entries.
 - Mantis 0000856: Security: Directory Traversal rrd.php.
 
-### openmediavault 0.5.11
+## openmediavault 0.5.11
 
 - Mantis 0000736: SMB/CIFS shares used more then once in a service. Causing permission errors and corrupting config.xml.
 - Mantis 0000853: ‘omv-mkgraph’ runs every 5 mins. By default it is set to 15min and can be modified via OMV_COLLECTD_RRDTOOL_MKGRAPH_INTERVAL.

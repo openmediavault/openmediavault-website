@@ -5,7 +5,7 @@ slug: "new-update-available-160"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.23
+## openmediavault 5.5.23
 
 - Update locales.
 - Issue #505: Prepend explanation to cron-apt notifications.

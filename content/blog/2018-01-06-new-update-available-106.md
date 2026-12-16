@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.96
+## openmediavault 3.0.96
 
 - Various improvements.
 - Mantis 0001870: Can’t mount some disks.

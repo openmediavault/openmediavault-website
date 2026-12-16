@@ -5,7 +5,7 @@ slug: "new-update-available-185"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.18
+## openmediavault 6.0.18
 
 - Quote names in quota SLS to support blanks in user/group names.
 - Issue #1247: Get network interface statistics via API.

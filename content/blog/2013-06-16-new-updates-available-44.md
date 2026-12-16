@@ -7,12 +7,27 @@ categories: ["News"]
 
 The following changes has been done:
 
-**openmediavault-clamav 0.4.8**
- **openmediavault-forkeddaapd 0.4.3**
- **openmediavault-iscsitarget 0.4.3**
- **openmediavault-ldap 0.4.4**
- **openmediavault-lvm2 0.4.3**
- **openmediavault-netatalk 0.4.8**
+## openmediavault-clamav 0.4.8
+
+- Update locales.
+
+## openmediavault-forkeddaapd 0.4.3
+
+- Update locales.
+
+## openmediavault-iscsitarget 0.4.3
+
+- Update locales.
+
+## openmediavault-ldap 0.4.4
+
+- Update locales.
+
+## openmediavault-lvm2 0.4.3
+
+- Update locales.
+
+## openmediavault-netatalk 0.4.8
 
 - Update locales.
 

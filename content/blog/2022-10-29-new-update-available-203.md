@@ -5,7 +5,7 @@ slug: "new-update-available-203"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.46-5
+## openmediavault 6.0.46-5
 
 - Update locale files.
 - Various improvements.

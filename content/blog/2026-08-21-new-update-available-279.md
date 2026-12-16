@@ -5,7 +5,7 @@ slug: "new-update-available-279"
 categories: ["News"]
 ---
 
-### openmediavault-nut 8.0.5
+## openmediavault-nut 8.0.5
 
 - Update i18n files.
 - Deny the UPS name `default`.

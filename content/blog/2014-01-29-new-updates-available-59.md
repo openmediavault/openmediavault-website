@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault-clamav 0.5.8
+## openmediavault-clamav 0.5.8
 
 - Update locales.
 - Fix and improve various issues.
 
-### openmediavault-nut 0.5.6
+## openmediavault-nut 0.5.6
 
 - Update locales.
 - Mantis 0000958: Display NUT syslog messages in WebGUI.

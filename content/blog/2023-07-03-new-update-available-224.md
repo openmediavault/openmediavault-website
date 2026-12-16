@@ -5,7 +5,7 @@ slug: "new-update-available-224"
 categories: ["News"]
 ---
 
-### openmediavault 6.4.7
+## openmediavault 6.4.7
 
 - Update locale files.
 - Ensure systemd-networkd and systemd-resolved services are unmasked and enabled.

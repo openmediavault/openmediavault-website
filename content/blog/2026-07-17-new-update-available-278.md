@@ -5,7 +5,7 @@ slug: "new-update-available-278"
 categories: ["News"]
 ---
 
-### openmediavault 8.5.3
+## openmediavault 8.5.3
 
 - Fix regression in shared folder creation page.
 - Do not overwrite the permissions for a shared folder after editing an existing.

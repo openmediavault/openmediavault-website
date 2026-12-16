@@ -5,6 +5,6 @@ slug: "new-update-available-233"
 categories: ["News"]
 ---
 
-### openmediavault 6.9.1
+## openmediavault 6.9.1
 
 - Security related improvements.

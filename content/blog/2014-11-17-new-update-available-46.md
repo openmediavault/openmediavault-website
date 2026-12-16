@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 1.1
+## openmediavault 1.1
 
 - Update locales.
 - Show equal named user/group entries in filesystem quota dialog.

@@ -5,6 +5,6 @@ slug: "new-update-available-143"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.2
+## openmediavault 5.5.2
 
 - Various improvements.

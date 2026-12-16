@@ -72,6 +72,17 @@ services:
 {{< button href="/install.html" >}}Install{{< /button >}}
 {{< button href="/install.html" class="text" >}}Text button{{< /button >}}
 
+## Release cards
+
+{{< cards cols="2" >}}
+{{< release label="Stable" version="8.3.1" debian="Debian 13 (Trixie)" >}}
+5ada7dea09dbb10365b6f245515e71c79c5398d8f8f1acda675ee6d8b572d2e5
+{{< /release >}}
+{{< release label="Oldstable (EOL)" version="7.4.17" debian="Debian 12 (Bookworm)" class="secondary" >}}
+ee20ddab3e42b320972cf3446b413ac698b4e5b85d1482ec52c8fdf247ffb28e
+{{< /release >}}
+{{< /cards >}}
+
 ## Cards
 
 {{< cards cols="2" >}}

@@ -5,7 +5,7 @@ slug: "update-openmediavault-0-3-0-5-beta-available"
 categories: ["News"]
 ---
 
-### openmediavault 0.3.0.5
+## openmediavault 0.3.0.5
 
 - Redirect rsyncd syslog messages to rsyncd.log.
 - Add ability to view rsyncd logs via WebGUI.
@@ -13,11 +13,23 @@ categories: ["News"]
 - Do not display a request dialog when downloading files via WebGUI (e.g. syslog files).
 - Mantis 0000438: [Network/interfaces] Method data is missing.
 
-**openmediavault-forkeddaapd 0.3.0.2**
- **openmediavault-iscsitarget 0.3.0.2**
- **openmediavault-lvm2 0.3.0.2**
- **openmediavault-netatalk 0.3.0.2**
- **openmediavault-nut 0.3.0.2**
+## openmediavault-forkeddaapd 0.3.0.2
+
+- Update locale files
+
+## openmediavault-iscsitarget 0.3.0.2
+
+- Update locale files
+
+## openmediavault-lvm2 0.3.0.2
+
+- Update locale files
+
+## openmediavault-netatalk 0.3.0.2
+
+- Update locale files
+
+## openmediavault-nut 0.3.0.2
 
 - Update locale files
 

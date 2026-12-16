@@ -5,7 +5,7 @@ slug: "new-update-available-197"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.36
+## openmediavault 6.0.36
 
 - Update locale files.
 - Enable remote searching in user/group management pages.

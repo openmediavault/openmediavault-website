@@ -5,6 +5,6 @@ slug: "new-update-available-190"
 categories: ["News"]
 ---
 
-### openmediavault-onedrive 6.1.0
+## openmediavault-onedrive 6.1.0
 
 - Use the Debian package of onedrive instead of the Docker container to support more platforms.

@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.1.24
+## openmediavault 2.1.24
 
 - Various improvements.

@@ -7,17 +7,17 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.5.4
+## openmediavault 0.5.4
 
 - Various improvements and bugfixes.
 - Disable the NTP daemon panic feature.
 - Mantis 0000810: Web interface does not load at all, blank screen.
 
-### openmediavault 0.5.5
+## openmediavault 0.5.5
 
 - Mantis 0000809: Not displaying FTP-log.
 
-### openmediavault-clamav 0.5.5
+## openmediavault-clamav 0.5.5
 
 - Update locales.
 - Fix bug when running a scan job manual via WebGUI.

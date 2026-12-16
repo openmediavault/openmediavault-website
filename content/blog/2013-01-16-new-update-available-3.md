@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.15
+## openmediavault 0.4.15
 
 - Mantis 0000701: parsing /etc/fstab failed => \n has write.
 

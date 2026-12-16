@@ -5,7 +5,7 @@ slug: "new-updates-available-20"
 categories: ["News"]
 ---
 
-### openmediavault-lvm2 0.3.0.12
+## openmediavault-lvm2 0.3.0.12
 
 - Update locales.
 - Mantis 0000605: Cannot resize LVM Logical Volume.

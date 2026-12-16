@@ -5,12 +5,12 @@ slug: "new-updates-available-142"
 categories: ["News"]
 ---
 
-### openmediavault 6.9.4
+## openmediavault 6.9.4
 
 - Update locale files.
 - Various UI enhancements.
 
-### openmediavault-podman 6.0
+## openmediavault-podman 6.0
 
 - Initial release.
 

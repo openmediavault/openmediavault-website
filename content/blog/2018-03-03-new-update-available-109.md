@@ -7,6 +7,6 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.98
+## openmediavault 3.0.98
 
 - Fix locking issue in SMB recycle bin cleanup and iptables scripts.

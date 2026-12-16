@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.3.0.10
+## openmediavault 0.3.0.10
 
 - Update locales.
 - Add ability to reset WebGUI states, e.g. grid column order, which are stored in a browser cookie.

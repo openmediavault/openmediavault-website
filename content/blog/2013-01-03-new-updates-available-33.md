@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.11
+## openmediavault 0.4.11
 
 - Fix issue related to Mantis 0000679.
 - Add ‘omv-update’ to update the package repository and install new packages from CLI.

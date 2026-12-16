@@ -5,7 +5,7 @@ slug: "new-update-available-159"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.22
+## openmediavault 5.5.22
 
 - Fixing package management issue with new UDEV rules. The old file was not removed automatically. Because of that please notice the information about the new UDEV rules in [5.5.21](/blog/2021/01/new-update-available-158/).
 - Fix monit/proftpd issue when implicit TLS is enabled.

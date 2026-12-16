@@ -7,6 +7,6 @@ slug: "{{ $name }}-{{ substr $hash 0 8 }}"
 categories: ["News"]
 ---
 
-**openmediavault x.y.z**
+## openmediavault x.y.z
 
-* Change one.
+- Change one.

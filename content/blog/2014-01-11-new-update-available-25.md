@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault-nut 0.5.5
+## openmediavault-nut 0.5.5
 
 - Update locales.
 - Mantis 0000948: Fix RRD for Powercom UPS which do not support battery monitoring.

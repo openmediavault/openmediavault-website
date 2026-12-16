@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.0.10
+## openmediavault 2.0.10
 
 - Update locales.
 - Fix bug in OMV.workspace.window.Container. Append child components after the parent initComponent method has been called.

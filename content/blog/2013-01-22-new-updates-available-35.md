@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.16
+## openmediavault 0.4.16
 
 - Update locales.
 - Mantis 0000704: Name with space are duplicated in shared folders ACL.
 
-### openmediavault-forkeddaapd 0.4.2
+## openmediavault-forkeddaapd 0.4.2
 
 - Fix problem when shared folder path contains spaces.
 

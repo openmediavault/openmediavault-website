@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 3.0.89
+## openmediavault 3.0.89
 
 - Various improvements.
 - Fix bug in System::getMemoryStats().

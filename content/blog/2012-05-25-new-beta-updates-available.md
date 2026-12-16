@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.3.0.11
+## openmediavault 0.3.0.11
 
 - Update locales.
 - Allow numbers as first character in a domain name.
@@ -15,15 +15,27 @@ The following changes has been done:
 - Mantis 0000476: Mask whole webgui during loading Debian package lists. This will prevent user from clicking the ‘Check’ button twice while APT database is locked.
 - Mantis 0000480: Hosts Datei und fqdn mit IP 127.0.0.1
 
-**openmediavault-forkeddaapd 0.3.0.3**
- **openmediavault-iscsitarget 0.3.0.3**
- **openmediavault-lvm2 0.3.0.4**
- **openmediavault-netatalk 0.3.0.3**
- **openmediavault-nut 0.3.0.4**
+## openmediavault-forkeddaapd 0.3.0.3
 
 - Update locales.
 
-### openmediavault-clamav 0.3
+## openmediavault-iscsitarget 0.3.0.3
+
+- Update locales.
+
+## openmediavault-lvm2 0.3.0.4
+
+- Update locales.
+
+## openmediavault-netatalk 0.3.0.3
+
+- Update locales.
+
+## openmediavault-nut 0.3.0.4
+
+- Update locales.
+
+## openmediavault-clamav 0.3
 
 - Initial release
 

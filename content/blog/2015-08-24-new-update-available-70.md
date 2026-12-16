@@ -7,7 +7,10 @@ categories: ["News"]
 
 The following changes were made:
 
-**openmediavault 2.1.10**
-**openmediavault 2.1.11**
+## openmediavault 2.1.10
+
+- Various UI improvements.
+
+## openmediavault 2.1.11
 
 - Various UI improvements.

@@ -5,7 +5,7 @@ slug: "update-openmediavault-0-3-0-4-beta-available"
 categories: ["News"]
 ---
 
-### openmediavault 0.3.0.4
+## openmediavault 0.3.0.4
 
 - Add ability to import groups via CSV.
 - Fix bugs related to system messages WebGUI.
@@ -14,11 +14,23 @@ categories: ["News"]
 - Mantis 0000434: Add one permission case in Share Folder create/edit dialog
 - Mantis 0000440: Multiple translation units and messages
 
-**openmediavault-forkeddaapd 0.3.0.1**
- **openmediavault-iscsitarget 0.3.0.1**
- **openmediavault-lvm2 0.3.0.1**
- **openmediavault-netatalk 0.3.0.1**
- **openmediavault-nut 0.3.0.1**
+## openmediavault-forkeddaapd 0.3.0.1
+
+- Update locale files
+
+## openmediavault-iscsitarget 0.3.0.1
+
+- Update locale files
+
+## openmediavault-lvm2 0.3.0.1
+
+- Update locale files
+
+## openmediavault-netatalk 0.3.0.1
+
+- Update locale files
+
+## openmediavault-nut 0.3.0.1
 
 - Update locale files
 

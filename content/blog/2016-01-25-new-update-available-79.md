@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 2.1.25
+## openmediavault 2.1.25
 
 - Fix postfix issue.
 - Display the S.M.A.R.T. health status of the monitored devices.

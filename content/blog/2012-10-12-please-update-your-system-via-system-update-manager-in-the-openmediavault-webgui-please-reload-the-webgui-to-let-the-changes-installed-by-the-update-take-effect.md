@@ -7,12 +7,12 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.4.1
+## openmediavault 0.4.1
 
 - Mantis 0000613: First letter in username automatically gets capitalized at log in.
 - Mantis 0000614: Firewall is not working. Caused by xmlstarlet issue.
 
-### openmediavault-clamav 0.4.1
+## openmediavault-clamav 0.4.1
 
 - Mantis 0000612: Add option to log (or not) clean files.
 

@@ -5,7 +5,7 @@ slug: "new-update-available-256"
 categories: ["News"]
 ---
 
-### openmediavault 7.5.2
+## openmediavault 7.5.2
 
 - Update locale files.
 - Fix database migration issue introduced by issue #1875.

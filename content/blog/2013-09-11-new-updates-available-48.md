@@ -7,11 +7,11 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.4.37
+## openmediavault 0.4.37
 
 - Mantis 0000817: Powermanagement – Power down button does not work.
 
-### openmediavault 0.5.9
+## openmediavault 0.5.9
 
 - Various improvements and bugfixes.
 - Mantis 0000817: Powermanagement – Power down button does not work.

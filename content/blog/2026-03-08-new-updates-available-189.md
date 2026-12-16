@@ -5,13 +5,13 @@ slug: "new-updates-available-189"
 categories: ["News"]
 ---
 
-### openmediavault 8.1.2
+## openmediavault 8.1.2
 
 - Several UI improvements.
 - Adapt nginx configuration to new http2 directive.
 - Relocate `System | Workbench` page to `System | Workbench | Settings`.
 
-### openmediavault-wbprefs 8.0
+## openmediavault-wbprefs 8.0
 
 - Initial release.
 

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 0.5.7
+## openmediavault 0.5.7
 
 - Various improvements and bugfixes.
 - Fix bug in user/group import RPC.
@@ -17,11 +17,11 @@ The following changes were made:
 - Mantis 0000817: Powermanagement – Power down button does not work.
 - Mantis 0000819: Column-Width not saved in Diagnostic -> System logs.
 
-### openmediavault-clamav 0.5.6
+## openmediavault-clamav 0.5.6
 
 - Modify ‘Run’ button icon.
 
-### openmediavault-usbbackup 0.5.7
+## openmediavault-usbbackup 0.5.7
 
 - Update locales.
 - Modify ‘Run’ button icon.

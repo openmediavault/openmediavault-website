@@ -5,7 +5,7 @@ slug: "new-update-available-237"
 categories: ["News"]
 ---
 
-### openmediavault 6.9.9
+## openmediavault 6.9.9
 
 - Configure exports only for enabled NFS versions.
 - Enhance database query to prevent an error when trying to run a SMART scheduled task via UI.

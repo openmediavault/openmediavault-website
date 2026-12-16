@@ -1,6 +1,6 @@
 {{- /*
   The only place that renders a button. Styles: "Buttons" in assets/css/custom.css.
-  Context (dict): label (HTML), href, class (variants: text, on-dark, alt, current),
+  Context (dict): label (HTML), href, class (variants: secondary, text, current),
   icon (icon name), target, rel, current (renders a <span> instead of a link).
 */ -}}
 {{- $class := printf "button %s" (.class | default "") | strings.TrimSpace -}}

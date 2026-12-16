@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes has been done:
 
-### openmediavault 0.3.0.15
+## openmediavault 0.3.0.15
 
 - Update locales.
 - Add feature to rescan SCSI bus via WebGUI.
@@ -16,16 +16,28 @@ The following changes has been done:
 - Mantis 0000521: Replace php5-auth-pam with php5-pam package because it has been dropped in Debian Wheezy.
 - Mantis 0000522: Improve DNS Service Discovery management.
 
-### openmediavault-netatalk 0.3.0.4
+## openmediavault-netatalk 0.3.0.4
 
 - Update locales.
 - Mantis 0000522: Improve DNS Service Discovery management.
 
-**openmediavault-clamav 0.3.0.5**
- **openmediavault-forkeddaapd 0.3.0.4**
- **openmediavault-iscsitarget 0.3.0.2**
- **openmediavault-lvm2 0.3.0.6**
- **openmediavault-nut 0.3.0.5**
+## openmediavault-clamav 0.3.0.5
+
+- Update locales.
+
+## openmediavault-forkeddaapd 0.3.0.4
+
+- Update locales.
+
+## openmediavault-iscsitarget 0.3.0.2
+
+- Update locales.
+
+## openmediavault-lvm2 0.3.0.6
+
+- Update locales.
+
+## openmediavault-nut 0.3.0.5
 
 - Update locales.
 

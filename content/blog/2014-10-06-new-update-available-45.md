@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 1.0.27.3
+## openmediavault 1.0.27.3
 
 - Remove browser language auto-detection.
 - Mantis 0001137: Can’t access the web interface, permanent refresh.

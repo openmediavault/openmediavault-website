@@ -5,7 +5,7 @@ slug: "new-update-available-257"
 categories: ["News"]
 ---
 
-### openmediavault 7.7.1
+## openmediavault 7.7.1
 
 - Update locale files.
 - Add `omv-salt deploy list-dirty` command to list dirty modules.

@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 1.5
+## openmediavault 1.5
 
 - Update locales.
 - Modify default grid column settings in S.M.A.R.T. dialog.

@@ -5,7 +5,7 @@ slug: "new-update-available-144"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.3
+## openmediavault 5.5.3
 
 - Update locales.
 - Allow adding custom Salt states for ‘omv.deploy.hosts’.

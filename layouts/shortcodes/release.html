@@ -1,0 +1,12 @@
+{{- /* ISO release card: {{< release label="Stable" version="8.3.1" debian="Debian 13 (Trixie)" class="text" >}}SHA256{{< /release >}}. class: button variant (default filled). Use inside {{< cards cols="2" >}}. Styles: "ISO release card" in assets/css/custom.css */ -}}
+{{- $version := .Get "version" -}}
+{{- $url := .Get "url" | default (printf "https://sourceforge.net/projects/openmediavault/files/iso/%s/openmediavault_%s-amd64.iso" $version $version) -}}
+<div class="omv-card omv-release">
+  <p class="omv-release-label">{{ .Get "label" }}</p>
+  <h3 class="omv-card-title">openmediavault {{ $version }}</h3>
+  <p class="omv-release-meta">{{ .Get "debian" }} &middot; amd64</p>
+  {{ partial "omv-button.html" (dict "label" "Download" "href" $url "icon" "mdi-download" "class" (.Get "class") "rel" "noopener") }}
+  <p class="omv-release-sha">SHA256</p>
+  <div class="highlight-wrapper">{{ transform.Highlight (strings.TrimSpace .Inner) "text" }}</div>
+</div>
+{{- /**/ -}}

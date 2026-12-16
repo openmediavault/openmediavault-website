@@ -5,7 +5,7 @@ slug: "new-update-available-149"
 categories: ["News"]
 ---
 
-### openmediavault 5.5.10
+## openmediavault 5.5.10
 
 - Update locales.
 - Fix bugs in date/time page. The field ‘Time servers’ was not marked as required when ‘Use NTP server’ was enabled. The field ‘Allowed clients’ was marked as required when ‘Use NTP server’ was disabled.

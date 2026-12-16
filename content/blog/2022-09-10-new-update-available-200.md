@@ -5,7 +5,7 @@ slug: "new-update-available-200"
 categories: ["News"]
 ---
 
-### openmediavault 6.0.39
+## openmediavault 6.0.39
 
 - Update locale files.
 - Various improvements, e.g. code refactoring of the Dashboard widgets.

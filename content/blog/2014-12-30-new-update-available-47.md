@@ -7,7 +7,7 @@ categories: ["News"]
 
 The following changes were made:
 
-### openmediavault 1.8
+## openmediavault 1.8
 
 - Update locales.
 - Improve omv-config command. Use –show to display the configuration data as JSON from the given XPath.
