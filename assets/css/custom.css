@@ -519,6 +519,13 @@ body .article-content > :last-child { margin-bottom: 0; }
 .omv-card tbody tr:last-child td { border-bottom: 0; }
 .omv-card .omv-card-body:has(table) { overflow-x: auto; }
 
+/* Tables in post content */
+.omv-post-content table { display: block; overflow-x: auto; width: 100%; border-collapse: collapse; margin: 0 0 1.5em; }
+.omv-post-content th, .omv-post-content td { padding: 10px 12px; text-align: left; vertical-align: top; }
+.omv-post-content th { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--omv-text-muted); border-bottom: 2px solid var(--omv-border); }
+.omv-post-content td { border-bottom: 1px solid var(--omv-border); font-size: 14px; }
+.omv-post-content tbody tr:last-child td { border-bottom: 0; }
+
 /* ISO release card (shortcode `release`) */
 .omv-release { display: flex; flex-direction: column; align-items: flex-start; }
 .omv-release-label { margin: 0; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: 0.5px; text-transform: uppercase; color: var(--omv-text-muted); }
