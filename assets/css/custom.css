@@ -536,7 +536,7 @@ body .article-content > :last-child { margin-bottom: 0; }
 .omv-release .highlight-wrapper pre { padding-top: 36px; } /* room for the copy button */
 
 /* News section (home page) */
-.omv-news-section { padding-top: 48px; border-top: 1px solid var(--omv-corporate-default); }
+.omv-news-section { padding-top: 48px; border-top: 1px solid var(--omv-border); }
 
 @media (max-width: 768px) {
   .omv-home { margin: -30px; }
