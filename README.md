@@ -1,6 +1,6 @@
 # openmediavault.org
 
-Source of <https://www.openmediavault.org>, built with [Hugo](https://gohugo.io/) v0.169.0 and the [Blowfish](https://blowfish.page/) theme.
+Source of <https://www.openmediavault.org>, built with [Hugo](https://gohugo.io/) v0.173.2 and the [Blowfish](https://blowfish.page/) theme.
 
 ## Local development
 
