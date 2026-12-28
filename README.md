@@ -101,7 +101,13 @@ Publisher and slot IDs are in `config/_default/params.toml` (`[adsense]`). `stat
 The theme is a git submodule pinned to a release. Theme files are never edited; customizations live in `assets/`, `layouts/` and `config/`.
 
 ```bash
-cd themes/blowfish && git fetch --tags && git checkout vX.Y.Z && cd ../..
+make update        # checks out the latest release tag (shallow)
+```
+
+If `git push` then fails with "The following submodule paths contain changes that can not be found on any remote: themes/blowfish" (happens with `push.recurseSubmodules=check`, because the shallow tag fetch leaves no remote branch containing the commit), run once:
+
+```bash
+git -C themes/blowfish fetch --depth 1 origin main
 ```
 
 Then compare `config/_default/params.toml` with `themes/blowfish/config/_default/params.toml` for new options and use a Hugo version the theme supports (see `themes/blowfish/theme.toml`).
