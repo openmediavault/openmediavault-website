@@ -67,6 +67,7 @@ The page or post title (`title` in the front matter) is rendered as the one and 
 
 - ISO release card (download page): `{{< release label="Stable" version="8.3.1" debian="Debian 13 (Trixie)" >}}SHA256{{< /release >}}`, placed inside `{{< cards cols="2" >}}`. The download URL is built from `version`, the SHA256 is the content and gets a copy button. `class="secondary"` makes the download button a secondary neutral one. For a new release only `version` and the checksum in `content/download.md` change.
 - YouTube: `{{< youtubeLite id="VIDEOID" >}}`
+- Image zoom: [PhotoSwipe](https://photoswipe.com/) (`assets/lib/photoswipe/`, started by `assets/js/gallery.js`) for images in news posts and in galleries (`<div class="omv-gallery"><a href="full.png"><img src="thumb.png" alt="Caption" loading="lazy"></a> ...</div>`). A linked image opens its link target, `alt` is the caption, `class="nozoom"` excludes an image. The two library files are the unmodified `dist/` files of the latest 5.x release tag of [dimsemenov/PhotoSwipe](https://github.com/dimsemenov/PhotoSwipe) on GitHub; `make update-photoswipe` replaces them (version in the banner of `photoswipe.esm.min.js`). Then check an image on `/screenshots.html` and commit.
 - All of these are shown on `/styleguide/` (not linked, not indexed).
 
 ## Icons

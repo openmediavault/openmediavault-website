@@ -18,10 +18,14 @@ HUGO ?= $(if $(CONTAINER_RUNTIME),$(CONTAINER_RUNTIME),$(error Neither podman no
 	$(if $(filter serve,$(MAKECMDGOALS)),-p 127.0.0.1:$(PORT):$(PORT)) \
 	$(HUGO_IMAGE)
 
-.PHONY: help submodules update build serve new clean sync
+PHOTOSWIPE_DIR := assets/lib/photoswipe
+PHOTOSWIPE_REPO := dimsemenov/PhotoSwipe
+
+.PHONY: help submodules update update-photoswipe build serve new clean sync
 
 help:
 	@echo "make update      update the Blowfish theme to its latest release (shallow); review and commit"
+	@echo "make update-photoswipe   update PhotoSwipe in $(PHOTOSWIPE_DIR) to the latest 5.x; review and commit"
 	@echo "make build       build the site into public/ (Hugo $(HUGO_VERSION) in a container)"
 	@echo "make serve       start the dev server on http://localhost:$(PORT)"
 	@echo "make new POST=blog/2026-11-11-1530-title.md   create a news post (HHMM keeps same-day posts sorted)"
@@ -40,6 +44,16 @@ update: submodules
 	git -C themes/blowfish fetch --depth 1 origin tag $$tag && git -C themes/blowfish checkout -q $$tag
 	@git status --short themes/blowfish
 	@echo "Hugo is pinned to $(HUGO_VERSION) (HUGO_VERSION in Makefile); check https://github.com/gohugoio/hugo/releases"
+
+update-photoswipe:
+	@# Only v5.*: a new major version may change the API used in assets/js/gallery.js
+	@tag=$$(git ls-remote --tags --refs --sort=-v:refname https://github.com/$(PHOTOSWIPE_REPO).git 'v5.*' | sed -n '1s|.*refs/tags/||p'); \
+	test -n "$$tag" || { echo "no release tag found"; exit 1; }; \
+	echo "PhotoSwipe -> $$tag"; \
+	for f in photoswipe.css photoswipe.esm.min.js; do \
+		curl -fsSL https://raw.githubusercontent.com/$(PHOTOSWIPE_REPO)/$$tag/dist/$$f -o $(PHOTOSWIPE_DIR)/$$f || exit 1; \
+	done
+	@git status --short $(PHOTOSWIPE_DIR)
 
 build: submodules
 	$(HUGO) --gc --minify

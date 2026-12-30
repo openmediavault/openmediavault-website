@@ -1,0 +1,6 @@
+{{- $alg := site.Params.fingerprintAlgorithm -}}
+{{- $css := resources.Get "lib/photoswipe/photoswipe.css" | resources.Minify | resources.Fingerprint $alg -}}
+{{- $photoswipe := resources.Get "lib/photoswipe/photoswipe.esm.min.js" | resources.Fingerprint $alg -}}
+{{- $gallery := resources.Get "js/gallery.js" | js.Build (dict "minify" true "params" (dict "photoswipe" $photoswipe.RelPermalink)) | resources.Fingerprint $alg -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<script type="module" src="{{ $gallery.RelPermalink }}" integrity="{{ $gallery.Data.Integrity }}"></script>
