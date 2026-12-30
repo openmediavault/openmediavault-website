@@ -14,6 +14,7 @@ showPagination: false
   <img src="/wp-content/uploads/2026/12/omv8_login_page.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_login_page.png" alt="openmediavault 8 Login page" loading="lazy">
   <img src="/wp-content/uploads/2026/12/omv8_dashboard_light.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_dashboard_light.png" alt="openmediavault 8 Dashboard (Light)" loading="lazy">
   <img src="/wp-content/uploads/2026/12/omv8_dashboard_dark.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_dashboard_dark.png" alt="openmediavault 8 Dashboard (Dark)" loading="lazy">
+  <img src="/wp-content/uploads/2026/12/omv8_live_dashboard_widgets.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_live_dashboard_widgets.png" alt="openmediavault 8 Dashboard (Dark) - Live widgets" loading="lazy">
   <img src="/wp-content/uploads/2026/12/omv8_filesystems_page.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_filesystems_page.png" alt="openmediavault 8 File systems" loading="lazy">
   <img src="/wp-content/uploads/2026/12/omv8_plugins_page.png" data-zoom-src="/wp-content/uploads/2026/12/omv8_plugins_page.png" alt="openmediavault 8 Plugins" loading="lazy">
 </div>
