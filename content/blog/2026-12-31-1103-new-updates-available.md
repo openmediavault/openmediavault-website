@@ -9,6 +9,7 @@ categories: ["News"]
 
 - Add the `Critical Log Messages` dashboard widget that lists the critical journal messages of the last 24 hours.
 - Add the dashboard widget property `cols` to let a widget span multiple columns. The dashboard now uses a CSS grid instead of CSS columns, so widgets are ordered row by row.
+- Do not evaluate URL query parameters as templates when they pre-fill form fields. This prevents script execution via a crafted link.
 
 ## openmediavault-bcache 8.0.5
 
@@ -17,6 +18,11 @@ categories: ["News"]
 ## openmediavault-k8s 8.2.11
 
 - Add the `Kubernetes - Events` dashboard widget.
+
+## openmediavault-k8s 8.2.12
+
+- Update i18n files.
+- Do not make SQLite snapshots world-readable.
 
 ## openmediavault-lvm2 8.0.6
 
